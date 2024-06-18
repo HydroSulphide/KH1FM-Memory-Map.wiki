@@ -15,7 +15,7 @@ Every Weapon has following stats at their corresponding offsets relative to the 
 **STEAM VERSION**
 
 |Name            |Attack |Critical Rate|Critical Bonus|Recoil |MP     |Model Address|Model String|
-|:---------------|:-----:|:-----------:|:------------:|:-----:|:-----:|:-----------:|:-----------|
+|:---------------|:-----:|:-----------:|:------------:|:-----:|:-----:|:-----------:|:----------:|
 |Kingdom Key     |2d2c268|2d2c269      |2d2c26a       |2d2c26b|2d2c270|2d2c238      |xw_ex_5010  |
 |Dream Sword     |2d2c2c0|2d2c2c1      |2d2c2c2       |2d2c2c3|2d2c2c8|2d2c290      |xw_dh_5000  |
 |Dream Shield    |2d2c318|2d2c319      |2d2c31a       |2d2c31b|2d2c320|2d2c2e8      |xw_dh_5010  |
@@ -44,7 +44,7 @@ Every Weapon has following stats at their corresponding offsets relative to the 
 **STEAM VERSION**
 
 |Name            |Attack |Critical Rate|Critical Bonus|Recoil |MP     |Model Address|Model String|
-|:---------------|:-----:|:-----------:|:------------:|:-----:|:-----:|:-----------:|:-----------|
+|:---------------|:-----:|:-----------:|:------------:|:-----:|:-----:|:-----------:|:----------:|
 |Mage´s Staff    |2d2c9f8|2d2c9f9      |2d2c9fa       |2d2c9fb|2d2ca00|2d2c9c8      |xw_ex_5210  |
 |Morning Star    |2d2ca50|2d2ca51      |2d2ca52       |2d2ca53|2d2ca58|2d2ca20      |xw_ex_5220  |
 |Shooting Star   |2d2caa8|2d2caa9      |2d2caaa       |2d2caab|2d2cab0|2d2ca78      |xw_ex_5230  |
@@ -67,7 +67,7 @@ Every Weapon has following stats at their corresponding offsets relative to the 
 **STEAM VERSION**
 
 |Name            |Attack |Critical Rate|Critical Bonus|Recoil |MP     |Model Address|Model String|
-|:---------------|:-----:|:-----------:|:------------:|:-----:|:-----:|:-----------:|:-----------|
+|:---------------|:-----:|:-----------:|:------------:|:-----:|:-----:|:-----------:|:----------:|
 |Knight´s Shield |2d2cf78|2d2cf79      |2d2cf7a       |2d2cf7b|2d2cf80|2d2cf48      |xw_ex_5410  |
 |Mythril Shield  |2d2cfd0|2d2cfd1      |2d2cfd2       |2d2cfd3|2d2cfd8|2d2cfa0      |xw_ex_5420  |
 |Onyx Shield     |2d2d028|2d2d029      |2d2d02a       |2d2d02b|2d2d030|2d2cff8      |xw_ex_5430  |
@@ -92,7 +92,7 @@ Every Weapon has following stats at their corresponding offsets relative to the 
 TODO: Check for the different "No Weapon" weapons
 
 |Name            |Attack |Critical Rate|Critical Bonus|Recoil |MP     |Model Address|Model String|
-|:---------------|:-----:|:-----------:|:------------:|:-----:|:-----:|:-----------:|:-----------|
+|:---------------|:-----:|:-----------:|:------------:|:-----:|:-----:|:-----------:|:----------:|
 |Tarzan Spear    |2d2d4f8|2d2d4f9      |2d2d4fa       |2d2d4fb|2d2d500|2d2d4c8      |xw_tz_5000  |
 |Aladdin Saber   |2d2d550|2d2d551      |2d2d552       |2d2d553|2d2d558|2d2d520      |xw_al_5000  |
 |*Crash*         |2d2d5a8|2d2d5a9      |2d2d5aa       |2d2d5ab|2d2d5b0|2d2d578      |xw_lm_5030  |
