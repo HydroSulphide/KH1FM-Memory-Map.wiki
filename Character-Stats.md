@@ -4,6 +4,7 @@
 
 |Stat                |Steam  |Epic   |PS2    |Size (Bytes)|
 |:-------------------|:-----:|:-----:|:-----:|:----------:|
+|Level               |2DE9364|       |       |1           |
 |HP Current          |2DE9365|       |       |1           |
 |HP Max              |2DE9366|       |       |1           |
 |MP Current          |2DE9367|       |       |1           |
