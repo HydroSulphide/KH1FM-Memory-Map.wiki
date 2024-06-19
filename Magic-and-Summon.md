@@ -1,5 +1,3 @@
-# General
-
 Unlock Magic and Summon Command Slot: 0x2DE9BD4 = 0
 
 Set value of desired tier to Tier Address of magic:
