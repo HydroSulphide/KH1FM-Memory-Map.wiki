@@ -19,7 +19,7 @@ amount = 99
 
 function _OnInit()
     if ENGINE_TYPE == "BACKEND" then
-        ConsolePrint("ScalingKeyblades - installed")
+        ConsolePrint("SetItemAmountInStock- installed")
     end
 end
 
