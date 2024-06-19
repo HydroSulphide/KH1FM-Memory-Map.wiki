@@ -52,7 +52,7 @@ Actions that can be set to a command slot (for example sora's summon slots start
 |2F |Strike           |
 |30 |Raid             |
 |31 |Judgement        |
-|32 |Fre              |
+|32 |Freeze           |
 |33 |Hit              |
 |34 |Counter          |
 |35 |Call             |
