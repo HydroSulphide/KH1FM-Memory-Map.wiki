@@ -32,4 +32,4 @@ function _OnFrame()
 end
 ``` 
 
-You can also find the script in this repository at: Lua/ExampleScripts/SetItemAmountInStock.lua
+You can also find the script in this repository at: [Lua/ExampleScripts/SetItemAmountInStock.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/SetItemAmountInStock.lua)
