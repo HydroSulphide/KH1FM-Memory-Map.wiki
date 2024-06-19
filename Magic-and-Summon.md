@@ -22,7 +22,7 @@ Set value of desired tier to Tier Address of magic:
 
 # Summon
 
-Set value of desired summon (from Command Action ID) to Summon Slot Address:
+Set value of desired summon (from Command Slot Action ID) to Summon Slot Address:
 
 |Name          |Address Steam|Address Epic|Address PS2|
 |:------------:|:-----------:|:----------:|:---------:|
