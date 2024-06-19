@@ -1,3 +1,5 @@
+# Magic
+
 Unlock Magic and Summon Command Slot: 0x2DE9BD4 = 0
 
 Set value of desired tier to Tier Address of magic:
@@ -17,6 +19,8 @@ Set value of desired tier to Tier Address of magic:
 |Gravity |2DE97F6           |                 |                |
 |Stop    |2DE97F7           |                 |                |
 |Aero    |2DE97F8           |                 |                |
+
+# Summon
 
 Set value of desired summon (from Command Action ID) to Summon Slot Address:
 
