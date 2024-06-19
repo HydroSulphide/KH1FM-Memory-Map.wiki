@@ -1,6 +1,7 @@
 # General
 
 Every Item has a stock address which holds the amount you have in stock starting at address: 0x2DE97F9
+
 You can use the ID of an item from the ItemID wiki page to set the amount of a specific Item in Stock.
 
 # Lua Example
