@@ -1,6 +1,9 @@
+# General
+
 Every Item has a stock address which holds the amount you have in stock starting at address: 0x2DE97F9
 You can use the ID of an item from the ItemID wiki page to set the amount of a specific Item in Stock.
 
+# Lua Example
 Here is a lua script as an example of how to fix the stocked amount of Power Up (ItemID = 0x98) to 99:
 
 ```
