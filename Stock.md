@@ -5,21 +5,23 @@ Every Item has a stock address which holds the amount you have in stock starting
 You can use the ID of an item from the [ItemID-Wikipage](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Item-ID) to set the amount of a specific Item in Stock.
 
 # Lua Example
-Here is a lua script as an example of how to fix the stocked amount of Power Up (ItemID = 0x98) to 99:
+Here is a lua script as an example of how to fix the stocked amount of Power Up to 99.
+It uses the Items table in [Lua/ExampleScripts/io_packages/GlobalConstants.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/io_packages/GlobalConstants.lua) to get the ID or the item:
 
 ```
-isSteamVersion = 0x232DD64
+require 'GlobalConstants'
 
-stockStartAddress = 0x2DE97F9
+local isSteamVersion = 0x232DD64
 
-itemID = 0x98 -- 0x98 = Power Up
-amount = 99 
+local stockStartAddress = 0x2DE97F9
+local amount = 99
 
 
 
+-- Initalizing the script
 function _OnInit()
     if ENGINE_TYPE == "BACKEND" then
-        ConsolePrint("SetItemAmountInStock- installed")
+        ConsolePrint("SetItemAmountInStock - installed")
     end
 end
 
@@ -27,7 +29,8 @@ end
 
 function _OnFrame()
     if ReadInt(isSteamVersion) == 0x41455453 then
-        WriteByte(stockStartAddress + itemID, amount)
+        -- Set the Byte of the address of the item in stock to the desired amount
+        WriteByte(stockStartAddress + Items.POWER_UP, amount)
     end
 end
 ``` 
