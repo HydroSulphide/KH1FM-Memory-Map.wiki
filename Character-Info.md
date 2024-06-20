@@ -91,4 +91,4 @@ Magic Bitmap:
 |Ability Slot 46     |2DE93D1|       |       |1           |
 |Ability Slot 47     |2DE93D2|       |       |1           |
 |Ability Slot 48     |2DE93D3|       |       |1           |
-|Magic Tier 1        |2DE93D4|       |       |1 (Bitmap)  |
+|Magic Unlocked      |2DE93D4|       |       |1 (Bitmap)  |
