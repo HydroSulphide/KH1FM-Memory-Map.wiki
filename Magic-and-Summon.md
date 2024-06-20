@@ -34,6 +34,8 @@ Unlock Magic is a one byte long Bitmap:
 
 ## Lua Example
 
+Here is a lua script as an example of how to unlock all Tier 3 spells for Sora and Donald. It uses the Magic table in module [Lua/ExampleScripts/io_packages/GlobalConstants.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/io_packages/GlobalConstants.lua) to get the ID of the Spells:
+
 ```
 require("GlobalConstants")
 
@@ -79,6 +81,8 @@ function _OnFrame()
     end
 end
 ```
+
+You can also find the script in this repository at: [Lua/ExampleScripts/UnlockMagic.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/UnlockMagic.lua)
 
 # Summon
 
