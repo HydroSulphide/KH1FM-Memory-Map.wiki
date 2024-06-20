@@ -111,7 +111,7 @@ Only confirmed on the steam version, but they should be the same on epic and ps2
 |88 |''    |Weapon (Goofy)      |
 |89 |''    |Accessory           |
 |8A |''    |Magic               |
-|8B |''    |Micky Mouse         |
+|8B |''    |Mickey Mouse         |
 |8C |''    |Playstation Circle  |
 |8D |''    |Playstation Cross   |
 |8E |''    |Playstation Triangle|
