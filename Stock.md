@@ -6,7 +6,7 @@ You can use the ID of an item from the [ItemID-Wikipage](https://github.com/Hydr
 
 # Lua Example
 Here is a lua script as an example of how to fix the stocked amount of Power Up to 99.
-It uses the Items table in [Lua/ExampleScripts/io_packages/GlobalConstants.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/io_packages/GlobalConstants.lua) to get the ID or the item:
+It uses the Items table in [Lua/ExampleScripts/io_packages/GlobalConstants.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/io_packages/GlobalConstants.lua) to get the ID of the item:
 
 ```
 require 'GlobalConstants'
