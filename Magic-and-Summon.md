@@ -10,15 +10,17 @@ Set value of desired tier to Tier Address of magic:
 |-ra |2    |
 |-ga |3    |
 
-|Magic   |Tier Address Steam|Tier Address Epic|Tier Address PS2|
-|:-------|:----------------:|:---------------:|:--------------:|
-|Fire    |2DE97F2           |                 |                |
-|Blizzard|2DE97F3           |                 |                |
-|Thunder |2DE97F4           |                 |                |
-|Cure    |2DE97F5           |                 |                |
-|Gravity |2DE97F6           |                 |                |
-|Stop    |2DE97F7           |                 |                |
-|Aero    |2DE97F8           |                 |                |
+|Magic              |Tier Address Steam|Tier Address Epic|Tier Address PS2|
+|:------------------|:----------------:|:---------------:|:--------------:|
+|Fire               |2DE97F2           |                 |                |
+|Blizzard           |2DE97F3           |                 |                |
+|Thunder            |2DE97F4           |                 |                |
+|Cure               |2DE97F5           |                 |                |
+|Gravity            |2DE97F6           |                 |                |
+|Stop               |2DE97F7           |                 |                |
+|Aero               |2DE97F8           |                 |                |
+|Unlock Magic Sora  |2DE9BD4           |                 |                |
+|Unlock Magic Donald|2DE9448           |                 |                |
 
 # Summon
 
