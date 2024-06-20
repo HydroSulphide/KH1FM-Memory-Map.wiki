@@ -6,10 +6,10 @@ You can use the ID of an item from the [ItemID-Wikipage](https://github.com/Hydr
 
 # Lua Example
 Here is a lua script as an example of how to fix the stocked amount of Power Up to 99.
-It uses the Items table in [Lua/ExampleScripts/io_packages/GlobalConstants.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/io_packages/GlobalConstants.lua) to get the ID of the item:
+It uses the Items table in module [Lua/ExampleScripts/io_packages/GlobalConstants.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/io_packages/GlobalConstants.lua) to get the ID of the item:
 
 ```
-require 'GlobalConstants'
+require("GlobalConstants")
 
 local isSteamVersion = 0x232DD64
 
@@ -21,7 +21,7 @@ local amount = 99
 -- Initalizing the script
 function _OnInit()
     if ENGINE_TYPE == "BACKEND" then
-        ConsolePrint("SetItemAmountInStock - installed")
+	ConsolePrint("SetItemAmountInStock - installed")
     end
 end
 
@@ -29,8 +29,8 @@ end
 
 function _OnFrame()
     if ReadInt(isSteamVersion) == 0x41455453 then
-        -- Set the Byte of the address of the item in stock to the desired amount
-        WriteByte(stockStartAddress + Items.POWER_UP, amount)
+	-- Set the Byte of the address of the item in stock to the desired amount
+    	WriteByte(stockStartAddress + GlobalConstants:GetItems().POWER_UP, amount)
     end
 end
 ``` 
