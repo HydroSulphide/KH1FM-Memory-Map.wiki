@@ -1,4 +1,5 @@
 Only confirmed on the steam version, but they should be the same on epic and ps2.
+The following two byte sequence starts a new page (journal): 0x0F01
 
 |ID |Symbol|Description         |
 |:-:|:----:|:-------------------|
