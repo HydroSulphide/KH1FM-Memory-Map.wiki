@@ -2,16 +2,6 @@
 
 Needs confirmation, but it seems that every character information is 74 Bytes long and starts with their level.
 
-Magic Bitmap:
-* 0000 0001: Fire
-* 0000 0010: Blizzard
-* 0000 0100: Thunder
-* 0000 1000: Cure
-* 0001 0000: Gravity
-* 0010 0000: Stop
-* 0100 0000: Aero
-* 1000 0000: *Unused?*
-
 # Sora
 
 |Stat                |Steam  |Epic   |PS2    |Size (Bytes)|
