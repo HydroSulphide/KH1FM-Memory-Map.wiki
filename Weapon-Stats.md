@@ -101,5 +101,43 @@ TODO: Check for the different "No Weapon" weapons
 |*Crash*         |2d2d6b0|2d2d6b1      |2d2d6b2       |2d2d6b3|2d2d6b8|2d2d680      |xw_pc_5000  |
 |*Crash*         |2d2d708|2d2d709      |2d2d70a       |2d2d70b|2d2d710|2d2d6d8      |xw_nothing  |
 
+# Lua Example
+Here is a lua script as an example of how to change the stats of the Kingdom Key Keyblade
+It uses the WeaponStatPointers, WeaponStatOffsets and WeaponModels tables in module [Lua/ExampleScripts/io_packages/GlobalConstants.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/io_packages/GlobalConstants.lua) to get the ID of the item:
+
+```
+require("GlobalConstants")
+
+local isSteamVersion = 0x232DD64
+
+local weaponStatStartAddress = 0x2d2c238
 
 
+
+-- Initalizing the script
+function _OnInit()
+    if ENGINE_TYPE == "BACKEND" then
+	ConsolePrint("CustomWeaponStats - installed")
+    end
+end
+
+
+
+function _OnFrame()
+    if ReadInt(isSteamVersion) == 0x41455453 then
+	-- Sets Strength of Kindom Key to 14 like Ultima Weapon
+	WriteByte(GlobalConstants:GetWeaponStatPointers().KINGDOM_KEY + GlobalConstants:GetWeaponStatOffsets().STRENGTH, 14)
+	-- Sets Critical Rate of Kindom Key to 200 like Wishing Star (always crititcal)
+	WriteByte(GlobalConstants:GetWeaponStatPointers().KINGDOM_KEY + GlobalConstants:GetWeaponStatOffsets().CRITICAL_RATE, 200)
+	-- Sets Critical Bonus of Kindom Key to 16 like One-Winged Angel
+	WriteByte(GlobalConstants:GetWeaponStatPointers().KINGDOM_KEY + GlobalConstants:GetWeaponStatOffsets().CRITICAL_BONUS, 16)
+	-- Sets Recoil of Kindom Key to 90 like Ultima Weapon
+	WriteByte(GlobalConstants:GetWeaponStatPointers().KINGDOM_KEY + GlobalConstants:GetWeaponStatOffsets().RECOIL, 90)
+	-- Sets MP of Kindom Key to 3 like Diamond Dust
+	WriteByte(GlobalConstants:GetWeaponStatPointers().KINGDOM_KEY + GlobalConstants:GetWeaponStatOffsets().MP, 3)
+	-- Sets Model of Kindom Key to Dream Sword
+	WriteString(GlobalConstants:GetWeaponStatPointers().KINGDOM_KEY + GlobalConstants:GetWeaponStatOffsets().MODEL, GlobalConstants:GetWeaponModels().DREAM_SWORD_MODEL)
+    end
+end
+```
+You can also find the script in this repository at: [Lua/ExampleScripts/CustomWeaponStats.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/CustomWeaponStats.lua)
