@@ -72,7 +72,7 @@ Only confirmed on the steam version, but they should be the same on epic and ps2
 |61 |'&'   |                    |
 |62 |'%'   |                    |
 |63 |'+'   |                    |
-|64 |'–'   |                    |
+|64 |'-'   |                    |
 |65 |'×'   |                    |
 |66 |'/'   |                    |
 |67 |'*'   |                    |
@@ -82,8 +82,8 @@ Only confirmed on the steam version, but they should be the same on epic and ps2
 |6B |':'   |                    |
 |6C |';'   |                    |
 |6D |'…'   |                    |
-|6E |'-'   |                    |
-|6F |'—'   |                    |
+|6E |'−'   |                    |
+|6F |'–'   |                    |
 |70 |'~'   |                    |
 |71 |'''   |                    |
 |72 |'“'   |                    |
@@ -196,6 +196,6 @@ Only confirmed on the steam version, but they should be the same on epic and ps2
 |F7 |'û'   |                    |
 |F8 |'ü'   |                    |
 |F9 |'°'   |                    |
-|FA |'——'  |                    |
+|FA |'—'   |                    |
 |FB |'»'   |                    |
 |FC |'«'   |                    |
