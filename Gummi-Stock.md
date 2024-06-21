@@ -2,7 +2,7 @@
 
 Every Gummi has a stock address which holds the amount you have in stock starting at address: 0x2DF51DC
 
-You can use the ID of a Gummi from the [GummiID-Wikipage](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Gummi-ID) to set the amount of a specific Gummi in Stock.
+You can use the ID of a Gummi from the [Gummi ID Wikipage](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Gummi-ID) to set the amount of a specific Gummi in Stock.
 
 ## Lua Example
 Here is a lua script as an example of how to fix the stocked amount of Ultima-G to 99.
