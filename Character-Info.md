@@ -251,6 +251,7 @@ Needs confirmation, but it seems that every character information is 74 Bytes lo
 
 |Stat                 |Steam  |Epic   |PS2    |Size (Bytes)|
 |:--------------------|:-----:|:-----:|:-----:|:----------:|
+|Munny                |2DFF77C|       |       |4           |
 |Shared Ability Slot 1|2DE98F9|       |       |1           |
 |Shared Ability Slot 2|2DE98FA|       |       |1           |
 |Shared Ability Slot 3|2DE98FB|       |       |1           |
