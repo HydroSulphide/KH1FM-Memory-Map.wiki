@@ -246,3 +246,12 @@ Needs confirmation, but it seems that every character information is 74 Bytes lo
 |Ability Slot 46     |2DE94B9|       |       |1           |
 |Ability Slot 47     |2DE94BA|       |       |1           |
 |Ability Slot 48     |2DE94BB|       |       |1           |
+
+# Shared
+
+|Stat                 |Steam  |Epic   |PS2    |Size (Bytes)|
+|:--------------------|:-----:|:-----:|:-----:|:----------:|
+|Shared Ability Slot 1|2DE98F9|       |       |1           |
+|Shared Ability Slot 2|2DE98FA|       |       |1           |
+|Shared Ability Slot 3|2DE98FB|       |       |1           |
+|Shared Ability Slot 4|2DE98FC|       |       |1           |
