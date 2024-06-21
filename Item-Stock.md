@@ -2,7 +2,7 @@
 
 Every Item has a stock address which holds the amount you have in stock starting at address: 0x2DE97F9
 
-You can use the ID of an item from the [ItemID-Wikipage](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Item-ID) to set the amount of a specific Item in Stock.
+You can use the ID of an item from the [Item ID Wikipage](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Item-ID) to set the amount of a specific Item in Stock.
 
 ## Lua Example
 Here is a lua script as an example of how to fix the stocked amount of Power Up to 99.
