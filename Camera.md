@@ -7,6 +7,25 @@ The names are related to my own definition of x, y and z axis:
 
 The default values change depending on the location. The values listed were noted at Traverse Town: First District.
 
+## Mode ID
+
+|ID |Name             |
+|:-:|:----------------|
+|00 |None             |
+|01 |Standard         |
+|02 |First Person Look|
+|03 |Lock On          |
+|04 |Climb            |
+|05 |Hang             |
+|06 |Pole             |
+|07 |Fixed Room Origin|
+|08 |Wall             |
+|09 |Small Room       |
+|0A |Pooh's Book      |
+|0B |First Person Run |
+
+## Modifiers
+
 |Name              |Address Steam|Address Epic|Address PS2|Default Value|Type |
 |:-----------------|:-----------:|:----------:|:---------:|:-----------:|:----|
 |Mode ID           |299BB08      |            |           |0            |Byte |
