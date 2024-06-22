@@ -25,7 +25,7 @@ The default values change depending on the location. The values listed were note
 |Rotation X    |506DF4       |            |           |-100         |Float|
 |Local Pan Z   |506DF8       |507A28      |           |350          |Float|
 |Rotation Y?   |506DFC       |            |           |1            |Float|
-|Rotation Y?   |506E00       |            |           |0            |Float|
+|Target Pan X  |506E00       |            |           |0            |Float|
 |Center Target?|506E08       |            |           |-100         |Float|
 |Rotation Y?   |506E0C       |            |           |1            |Float|
 
