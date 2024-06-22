@@ -102,6 +102,7 @@ TODO: Check for the different "No Weapon" weapons
 |*Crash*         |2d2d708|2d2d709      |2d2d70a       |2d2d70b|2d2d710|2d2d6d8      |xw_nothing  |
 
 # Lua Example
+
 Here is a lua script as an example of how to change the stats of the Kingdom Key Keyblade
 It uses the WeaponStatPointers, WeaponStatOffsets and WeaponModels tables in module [Lua/ExampleScripts/io_packages/GlobalConstants.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/io_packages/GlobalConstants.lua) to get the ID of the item:
 
