@@ -7,6 +7,12 @@ The names are related to my own definition of x, y and z axis:
 
 The default values change depending on the location. The values listed were noted at Traverse Town: First District.
 
+|Name              |Address Steam|Address Epic|Address PS2|Default Value|Type |
+|:-----------------|:-----------:|:----------:|:---------:|:-----------:|:----|
+|Mode ID           |299BB08      |            |           |0            |Byte |
+|Min Angle Y       |3EA3C8       |            |           |-0.2617993951|Float|
+|Max Angle Y       |3EA384       |            |           |0.8726646304 |Float|
+
 # Standard
 
 |Name              |Address Steam|Address Epic|Address PS2|Default Value|Type |
