@@ -150,4 +150,4 @@ function _OnFrame()
     end
 end
 ```
-You can also find the script in this repository at: [Lua/ExampleScripts/ZoomedOutCamera.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/ZoomedOutCamera.lua)
+You can also find the script in this repository at: [Lua/ExampleScripts/CameraZoom.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/CameraZoom.lua)
