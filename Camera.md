@@ -85,6 +85,9 @@ The default values change depending on the location. The values listed were note
 |Local Offset X|2DE9114      |            |           |0            |Float|
 
 # Lua Example
+
+## Camera Zoom
+
 Here is a lua script as an example of how to change the camera in every mode to a more zoomed out alternative.
 It uses the Camera table in module [Lua/ExampleScripts/io_packages/GlobalConstants.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/io_packages/GlobalConstants.lua) to get the ID of the item:
 
@@ -151,3 +154,38 @@ function _OnFrame()
 end
 ```
 You can also find the script in this repository at: [Lua/ExampleScripts/CameraZoom.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/CameraZoom.lua)
+
+## Camera Range
+
+Here is a lua script as an example of how to change the cameras range from straight under to straight above Sora.
+It uses the Camera table in module [Lua/ExampleScripts/io_packages/GlobalConstants.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/io_packages/GlobalConstants.lua) to get the ID of the item:
+
+```
+require("GlobalConstants")
+
+local isSteamVersion = 0x232DD64
+
+local cameraMinAngle = -1.5
+local cameraMaxAngle = 1.5
+
+
+
+-- Initalizing the script
+function _OnInit()
+    if ENGINE_TYPE == "BACKEND" then
+	ConsolePrint("CameraRange - installed")
+    end
+end
+
+
+
+function _OnFrame()
+    if ReadInt(isSteamVersion) == 0x41455453 then
+	-- Sets min angle straight under Sora
+	WriteFloat(GlobalConstants:GetCamera().MIN_Y_ANGLE, cameraMinAngle)
+	-- Sets max angle straight above Sora
+	WriteFloat(GlobalConstants:GetCamera().MAX_Y_ANGLE, cameraMaxAngle)
+    end
+end
+```
+You can also find the script in this repository at: [Lua/ExampleScripts/CameraRange.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/CameraRange.lua)
