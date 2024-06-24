@@ -12,7 +12,7 @@ Needs confirmation, but it seems that every character information is 74 Bytes lo
 |MP Current          |2DE9367|       |       |1           |
 |MP Max              |2DE9368|       |       |1           |
 |AP Max              |2DE9369|       |       |1           |
-|Attack              |2DE936A|       |       |1           |
+|Strength            |2DE936A|       |       |1           |
 |Defense             |2DE936B|       |       |1           |
 |Accessories Max     |2DE937C|       |       |1           |
 |Accessory Slot 1    |2DE937D|       |       |1           |
@@ -94,7 +94,7 @@ Needs confirmation, but it seems that every character information is 74 Bytes lo
 |MP Current          |2DE93DB|       |       |1           |
 |MP Max              |2DE93DC|       |       |1           |
 |AP Max              |2DE93DD|       |       |1           |
-|Attack              |2DE93DE|       |       |1           |
+|Strength            |2DE93DE|       |       |1           |
 |Defense             |2DE93DF|       |       |1           |
 |Accessories Max     |2DE93F0|       |       |1           |
 |Accessory Slot 1    |2DE93F1|       |       |1           |
@@ -176,7 +176,7 @@ Needs confirmation, but it seems that every character information is 74 Bytes lo
 |MP Current          |2DE944F|       |       |1           |
 |MP Max              |2DE9350|       |       |1           |
 |AP Max              |2DE9351|       |       |1           |
-|Attack              |2DE9352|       |       |1           |
+|Strength            |2DE9352|       |       |1           |
 |Defense             |2DE9353|       |       |1           |
 |Accessories Max     |2DE9364|       |       |1           |
 |Accessory Slot 1    |2DE9365|       |       |1           |
