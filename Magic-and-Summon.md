@@ -88,6 +88,8 @@ You can also find the script in this repository at: [Lua/ExampleScripts/UnlockMa
 
 ## Damage
 
+Gravity is percentage based. Stop and Aero is duration in seconds.
+
 |Magic              |Steam  |Epic   |PS2    |Default|
 |:------------------|:-----:|:-----:|:-----:|:-----:|
 |Fire               |2D28CB0|       |       |20     |
