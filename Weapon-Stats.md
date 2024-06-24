@@ -35,7 +35,7 @@ Every Weapon has following stats at their corresponding offsets relative to the 
 |Oblivion        |2d2c7e8|2d2c7e9      |2d2c7ea       |2d2c7eb|2d2c7f0|2d2c7b8      |xw_ex_5130  |
 |Lady Luck       |2d2c840|2d2c841      |2d2c842       |2d2c843|2d2c848|2d2c810      |xw_ex_5140  |
 |Wishing Star    |2d2c898|2d2c899      |2d2c89a       |2d2c89b|2d2c8a0|2d2c868      |xw_ex_5150  |
-|Ultima Weapon   |2d2c8f0|2d2c8f1      |2d2c8f2       |2d2c8f3|2d2c8f8|2d2c8c0      |xw_ex_5160  |
+|Ultima          |2d2c8f0|2d2c8f1      |2d2c8f2       |2d2c8f3|2d2c8f8|2d2c8c0      |xw_ex_5160  |
 |Diamond Dust    |2d2c948|2d2c949      |2d2c94a       |2d2c94b|2d2c950|2d2c918      |xw_ex_5190  |
 |One-Winged Angel|2d2c9a0|2d2c9a1      |2d2c9a2       |2d2c9a3|2d2c9a8|2d2c970      |xw_ex_5200  |
 
