@@ -1,5 +1,7 @@
 # Magic
 
+## Unlock
+
 Unlock Magic and Summon Command Slot: 0x2DE9BD4 = 0
 
 Set value of desired tier to Tier Address of magic:
@@ -32,7 +34,7 @@ Unlock Magic is a one byte long Bitmap:
 * 0100 0000: Aero
 * 1000 0000: *Unused?*
 
-## Lua Example
+### Lua Example
 
 Here is a lua script as an example of how to unlock all Tier 3 spells for Sora and Donald. It uses the Magic table in module [Lua/ExampleScripts/io_packages/GlobalConstants.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/io_packages/GlobalConstants.lua) to get the ID of the Spells:
 
@@ -83,6 +85,68 @@ end
 ```
 
 You can also find the script in this repository at: [Lua/ExampleScripts/UnlockMagic.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/UnlockMagic.lua)
+
+## Damage
+
+|Magic              |Steam  |Epic   |PS2    |Default|
+|:------------------|:-----:|:-----:|:-----:|:-----:|
+|Fire               |2D28CB0|       |       |20     |
+|Fira               |2D28D20|       |       |28     |
+|Firaga             |2D28D90|       |       |36     |
+|Blizzard           |2D28E00|       |       |22     |
+|Blizzara           |2D28E70|       |       |27     |
+|Blizzaga           |2D28EE0|       |       |34     |
+|Thunder            |2D28F50|       |       |16     |
+|Thundara           |2D28FC0|       |       |20     |
+|Thundaga           |2D29030|       |       |26     |
+|Cure               |2D290A0|       |       |15     |
+|Cura               |2D29110|       |       |27     |
+|Curaga             |2D29180|       |       |36     |
+|Gravity            |2D291F0|       |       |40     |
+|Gravira            |2D29260|       |       |55     |
+|Graviga            |2D292D0|       |       |70     |
+|Stop               |2D29340|       |       |2      |
+|Stopra             |2D293B0|       |       |2      |
+|Stopga             |2D29420|       |       |2      |
+|Aero               |2D2945C|       |       |18     |
+|Aerora             |2D294CC|       |       |18     |
+|Aeroga             |2D2953C|       |       |18     |
+
+### Lua Example
+
+Here is a lua script as an example of how to edit magic damage. It uses the MagicDamage table in module [Lua/ExampleScripts/io_packages/GlobalConstants.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/io_packages/GlobalConstants.lua):
+
+```
+require("GlobalConstants")
+
+local isSteamVersion = 0x232DD64
+
+local fireDamage = 100 -- set fire damage to 100 + MP
+local gravityDamage = 90 -- set gravity damage percentage to 90% + 5% * MP
+local stopraDuration = 10 -- sets stopra duration to 10 + MP seconds
+local aerogaDuration = 60 -- sets aeroga duration to 60 + 2 * MP seconds
+
+
+-- Initalizing the script
+function _OnInit()
+    if ENGINE_TYPE == "BACKEND" then
+	ConsolePrint("CustomMagicDamage - installed")
+    end
+end
+
+
+
+function _OnFrame()
+    if ReadInt(isSteamVersion) == 0x41455453 then
+	WriteByte(GlobalConstants:GetMacigDamage().FIRE, fireDamage)
+	WriteByte(GlobalConstants:GetMacigDamage().GRAVITY, gravityDamage)
+	WriteByte(GlobalConstants:GetMacigDamage().STOPRA, stopraDuration)
+	WriteByte(GlobalConstants:GetMacigDamage().AEROGA, aerogaDuration)
+    end
+end
+```
+
+You can also find the script in this repository at: [Lua/ExampleScripts/CustomMagicDamage.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/CustomMagicDamage.lua)
 
 # Summon
 
