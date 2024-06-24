@@ -51,3 +51,41 @@ Magic and Abilites expect MP * 100 as short (2 Bytes). Summons expect the MP wit
 |Tinker Bell         |2D22E48|       |       |1           |3      |
 |Mushu               |2D22E50|       |       |1           |3      |
 |Simba               |2D22E58|       |       |1           |2      |
+
+# Lua Example
+
+Here is a lua script as an example of how to MP costs. It uses the MPCosts table in module [Lua/ExampleScripts/io_packages/GlobalConstants.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/io_packages/GlobalConstants.lua):
+
+```
+require("GlobalConstants")
+
+local isSteamVersion = 0x232DD64
+
+-- spells and abilities expect MP * 100 or 30 like fire and blizzard
+local thundagaMPCost = 30
+local arsArcanumMPCost = 100 -- 1 MP
+local tornadoMPCost = 200 -- 2 MP
+-- summons expect plain MP value 
+local tinkerBellMPCost = 1 -- 1 MP
+
+
+-- Initalizing the script
+function _OnInit()
+    if ENGINE_TYPE == "BACKEND" then
+	ConsolePrint("CustomMPCost - installed")
+    end
+end
+
+
+
+function _OnFrame()
+    if ReadInt(isSteamVersion) == 0x41455453 then
+    	WriteShort(GlobalConstants:GetMPCosts().THUNDAGA, thundagaMPCost)
+    	WriteShort(GlobalConstants:GetMPCosts().ARS_ARCANUM, arsArcanumMPCost)
+    	WriteShort(GlobalConstants:GetMPCosts().TORNADO, tornadoMPCost)
+    	WriteShort(GlobalConstants:GetMPCosts().TINKER_BELL, tinkerBellMPCost)
+    end
+end
+```
+
+You can also find the script in this repository at: [Lua/ExampleScripts/CustomMPCosts.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/CustomMPCosts.lua)
