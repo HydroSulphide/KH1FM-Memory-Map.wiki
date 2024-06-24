@@ -88,4 +88,4 @@ function _OnFrame()
 end
 ```
 
-You can also find the script in this repository at: [Lua/ExampleScripts/CustomMPCosts.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/CustomMPCosts.lua)
+You can also find the script in this repository at: [Lua/ExampleScripts/CustomMPCost.lua](https://github.com/HydroSulphide/KH1FM-Memory-Map/blob/main/Lua/ExampleScripts/CustomMPCost.lua)
