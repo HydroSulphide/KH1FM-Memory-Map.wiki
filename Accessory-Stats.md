@@ -1,9 +1,13 @@
+# General
+
 Every Accessory has following stats at their corresponding offsets relative to the start address:
 * HP: +0x0
 * MP: +0x1
 * Strength: +0x2
 * Defense: +0x3
 * AP: +0x4
+
+# Start Address
 
 |Name                |Steam  |Epic   |PS2    |
 |:-------------------|:-----:|:-----:|:-----:|
