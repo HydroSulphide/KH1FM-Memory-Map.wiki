@@ -1,6 +1,6 @@
 # General
 
-Every Accessory has following stats at their corresponding offsets relative to the start address:
+Every Item has following stats at their corresponding offsets relative to the start address:
 * Type: +0x0
 * Strength (Consumables): +0x4
 * Price Buy: +0x6 (2 Bytes)
