@@ -285,6 +285,16 @@ Following types are used:
 
 # Rewards
 
+Every reward entry is 2 bytes long. The first byte is the reward ID and the second byte is the reward type.
+Following types are used:
+|Reward Entry (2 bytes)  |Reward Type     |Link to ID List                                                                |
+|:----------------------:|:---------------|:-----------------------------------------------------------------------------:|
+|XX01                    |Ability (Sora)  |[Ability-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Ability-ID)|
+|XX11                    |Ability (Donald)|[Ability-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Ability-ID)|
+|XX21                    |Ability (Goofy) |[Ability-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Ability-ID)|
+|XXB1                    |Ability (Shared)|[Ability-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Ability-ID)|
+|XXF0                    |Item            |[Item-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Item-ID)      |                                                    
+
 |Reward                        |Description                                            |Steam  |Epic   |PS2    |Default|
 |:-----------------------------|:------------------------------------------------------|:-----:|:-----:|:-----:|:-----:|
 |Elixir                        |Leon Fight (Traverse Town)                             |2D2F3E8|       |       |       |
@@ -296,6 +306,7 @@ Following types are used:
 |Earthshine                    |Leon Waterway                                          |2D2F40C|       |       |       |
 |Jungle King                   |Deep Jungle                                            |2D2F40E|       |       |       |
 |Three Wishes                  |Agrabah                                                |2D2F410|       |       |       |
+|Fairy Harp                    |Neverland                                              |2D2F412|       |       |       |
 |Pumpkinhead                   |Halloween Town                                         |2D2F414|       |       |       |
 |Crabclaw                      |Atlantica                                              |2D2F416|       |       |       |
 |Divine Rose                   |Belle                                                  |2D2F418|       |       |       |
