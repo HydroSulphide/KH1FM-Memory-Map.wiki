@@ -71,217 +71,217 @@ Following types are used:
 
 |Location                 |Item                          |Steam |Epic  |PS2   |Default|
 |:------------------------|:-----------------------------|:----:|:----:|:----:|:-----:|
-|Tree House               |Mega-Potion                   |528E54|      |      |       |
-|Tree House               |Protect Chain                 |528E56|      |      |       |
-|Hippo's Lagoon           |Puppies (25-27)               |528E58|      |      |       |
-|Hippo's Lagoon           |Mega-Potion                   |528E5A|      |      |       |
-|Hippo's Lagoon           |Meteor-G                      |528E5C|      |      |       |
-|Vines 2                  |Mithril                       |528E60|      |      |       |
-|Vines                    |Puppies (28-30)               |528E62|      |      |       |
-|Climbing Trees           |Thundara-G                    |528E64|      |      |       |
-|Tunnel                   |Mega-Ether                    |528E68|      |      |       |
-|Cavern of Hearts         |Orichalcum                    |528E6A|      |      |       |
-|Camp                     |Puppies (34-36)               |528E6C|      |      |       |
-|Tent                     |Mythril Shard                 |528E6E|      |      |       |
-|Waterfall Cavern         |Mythril Shard                 |528E70|      |      |       |
-|Waterfall Cavern         |Puppies (31-33)               |528E72|      |      |       |
-|Waterfall Cavern         |Mithril                       |528E74|      |      |       |
-|Waterfall Cavern         |Orichalcum                    |528E76|      |      |       |
-|Cliff                    |Mega-Potion                   |528E78|      |      |       |
-|Cliff                    |Mythril Shard                 |528E7A|      |      |       |
-|Tree House               |Mithril                       |528E7C|      |      |       |
+|Tree House               |Mega-Potion                   |528E54|      |      |049E   |
+|Tree House               |Protect Chain                 |528E56|      |      |04AE   |
+|Hippo's Lagoon           |Puppies (25-27)               |528E58|      |      |0094   |
+|Hippo's Lagoon           |Mega-Potion                   |528E5A|      |      |0060   |
+|Hippo's Lagoon           |Meteor-G                      |528E5C|      |      |03E2   |
+|Vines 2                  |Mithril                       |528E60|      |      |0FE0   |
+|Vines                    |Puppies (28-30)               |528E62|      |      |00A4   |
+|Climbing Trees           |Thundara-G                    |528E64|      |      |03B2   |
+|Tunnel                   |Mega-Ether                    |528E68|      |      |0070   |
+|Cavern of Hearts         |Orichalcum                    |528E6A|      |      |04BE   |
+|Camp                     |Puppies (34-36)               |528E6C|      |      |00C4   |
+|Tent                     |Mythril Shard                 |528E6E|      |      |0FD0   |
+|Waterfall Cavern         |Mythril Shard                 |528E70|      |      |0FD0   |
+|Waterfall Cavern         |Puppies (31-33)               |528E72|      |      |00B4   |
+|Waterfall Cavern         |Mithril                       |528E74|      |      |0FE0   |
+|Waterfall Cavern         |Orichalcum                    |528E76|      |      |0FF0   |
+|Cliff                    |Mega-Potion                   |528E78|      |      |072E   |
+|Cliff                    |Mythril Shard                 |528E7A|      |      |073E   |
+|Tree House               |Mithril                       |528E7C|      |      |075E   |
 
 ## Hundred Acre Wood
 
 |Location                 |Item                          |Steam |Epic  |PS2   |Default|
 |:------------------------|:-----------------------------|:----:|:----:|:----:|:-----:|
-|Meadow                   |Mythril Shard                 |528EAE|      |      |       |
-|Bouncing Spot            |Mythril Shard                 |528EB0|      |      |       |
-|Bouncing Spot            |Dark Matter                   |528EB2|      |      |       |
-|Bouncing Spot            |AP Up                         |528EB4|      |      |       |
+|Meadow                   |Mythril Shard                 |528EAE|      |      |0FD0   |
+|Bouncing Spot            |Mythril Shard                 |528EB0|      |      |04CE   |
+|Bouncing Spot            |Dark Matter                   |528EB2|      |      |09BE   |
+|Bouncing Spot            |AP Up                         |528EB4|      |      |04DE   |
 
 ## Agrabah
 
 |Location                        |Item                          |Steam |Epic  |PS2   |Default|
 |:-------------------------------|:-----------------------------|:----:|:----:|:----:|:-----:|
-|Plaza                           |Mega-Potion                   |528EEA|      |      |       |
-|Plaza                           |Mega-Ether                    |528EEC|      |      |       |
-|Plaza                           |Cottage                       |528EEE|      |      |       |
-|Alley                           |Mega-Potion                   |528EF0|      |      |       |
-|Bazaar                          |Thundara-G                    |528EF2|      |      |       |
-|Bazaar                          |Fire Ring                     |528EF4|      |      |       |
-|Main Street                     |Mega-Ether                    |528EF6|      |      |       |
-|Main Street                     |Dark Matter                   |528EF8|      |      |       |
-|Main Street                     |Mythril                       |528EFA|      |      |       |
-|Palace Gates                    |Protera Chain                 |528EFC|      |      |       |
-|Palace Gates                    |Puppies (52-54)               |528EFE|      |      |       |
-|Palace Gates                    |Osmose-G 1                    |528F00|      |      |       |
-|Storage Room                    |AP Up                         |528F02|      |      |       |
-|Storage Room                    |Mega-Potion                   |528F04|      |      |       |
-|Cave of Wonders: Entrance       |Mega-Ether                    |528F06|      |      |       |
-|Cave of Wonders: Entrance       |Puppies (49-51)               |528F08|      |      |       |
-|Cave of Wonders: Hall           |Elixir                        |528F0A|      |      |       |
-|Cave of Wonders: Hall           |Mythril Shard                 |528F0C|      |      |       |
-|Cave of Wonders: Bottomless Hall|Cottage                       |528F0E|      |      |       |
-|Cave of Wonders: Bottomless Hall|Elixir                        |528F10|      |      |       |
-|Cave of Wonders: Bottomless Hall|Mega-Potion                   |528F12|      |      |       |
-|Cave of Wonders: Treasure Room  |Puppies (37-39)               |528F14|      |      |       |
-|Cave of Wonders: Treasure Room  |Mytrhil Shard                 |528F16|      |      |       |
-|Cave of Wonders: Treasure Room  |Thundaga-G                    |528F18|      |      |       |
-|Cave of Wonders: Treasure Room  |Defense Up                    |528F1A|      |      |       |
-|Cave of Wonders: Relic Chamber  |Mythril                       |528F1C|      |      |       |
-|Cave of Wonders: Relic Chamber  |Thunder Ring                  |528F1E|      |      |       |
-|Cave of Wonders: Dark Chamber   |Protera Chain                 |528F20|      |      |       |
-|Cave of Wonders: Dark Chamber   |Meteor-G                      |528F22|      |      |       |
-|Cave of Wonders: Dark Chamber   |Torn Page 3                   |528F24|      |      |       |
-|Cave of Wonders: Dark Chamber   |Cottage                       |528F26|      |      |       |
-|Cave of Wonders: Silent Chamber |Thundara-G                    |528F28|      |      |       |
-|Cave of Wonders: Hidden Room    |Haste2-G                      |528F2A|      |      |       |
-|Cave of Wonders: Hidden Room    |Puppies (46-48)               |528F2C|      |      |       |
-|Aladdin's House                 |Scissors-G 1                  |528F2E|      |      |       |
-|Aladdin's House                 |Megalixir                     |528F30|      |      |       |
-|Cave of Wonders: Entrance       |Ifrit Belt                    |528F32|      |      |       |
+|Plaza                           |Mega-Potion                   |528EEA|      |      |0060   |
+|Plaza                           |Mega-Ether                    |528EEC|      |      |0070   |
+|Plaza                           |Cottage                       |528EEE|      |      |04EE   |
+|Alley                           |Mega-Potion                   |528EF0|      |      |0060   |
+|Bazaar                          |Thundara-G                    |528EF2|      |      |03B2   |
+|Bazaar                          |Fire Ring                     |528EF4|      |      |04FE   |
+|Main Street                     |Mega-Ether                    |528EF6|      |      |0070   |
+|Main Street                     |Dark Matter                   |528EF8|      |      |09CE   |
+|Main Street                     |Mythril                       |528EFA|      |      |050E   |
+|Palace Gates                    |Protera Chain                 |528EFC|      |      |076E   |
+|Palace Gates                    |Puppies (52-54)               |528EFE|      |      |0124   |
+|Palace Gates                    |Osmose-G 1                    |528F00|      |      |02E2   |
+|Storage Room                    |AP Up                         |528F02|      |      |051E   |
+|Storage Room                    |Mega-Potion                   |528F04|      |      |0060   |
+|Cave of Wonders: Entrance       |Mega-Ether                    |528F06|      |      |0070   |
+|Cave of Wonders: Entrance       |Puppies (49-51)               |528F08|      |      |0114   |
+|Cave of Wonders: Hall           |Elixir                        |528F0A|      |      |0040   |
+|Cave of Wonders: Hall           |Mythril Shard                 |528F0C|      |      |0FD0   |
+|Cave of Wonders: Bottomless Hall|Cottage                       |528F0E|      |      |0900   |
+|Cave of Wonders: Bottomless Hall|Elixir                        |528F10|      |      |052E   |
+|Cave of Wonders: Bottomless Hall|Mega-Potion                   |528F12|      |      |053E   |
+|Cave of Wonders: Treasure Room  |Puppies (37-39)               |528F14|      |      |00D4   |
+|Cave of Wonders: Treasure Room  |Mytrhil Shard                 |528F16|      |      |0FD0   |
+|Cave of Wonders: Treasure Room  |Thundaga-G                    |528F18|      |      |03C2   |
+|Cave of Wonders: Treasure Room  |Defense Up                    |528F1A|      |      |0990   |
+|Cave of Wonders: Relic Chamber  |Mythril                       |528F1C|      |      |0FE0   |
+|Cave of Wonders: Relic Chamber  |Thunder Ring                  |528F1E|      |      |077E   |
+|Cave of Wonders: Dark Chamber   |Protera Chain                 |528F20|      |      |054E   |
+|Cave of Wonders: Dark Chamber   |Meteor-G                      |528F22|      |      |03E2   |
+|Cave of Wonders: Dark Chamber   |Torn Page 3                   |528F24|      |      |0D60   |
+|Cave of Wonders: Dark Chamber   |Cottage                       |528F26|      |      |0900   |
+|Cave of Wonders: Silent Chamber |Thundara-G                    |528F28|      |      |03B2   |
+|Cave of Wonders: Hidden Room    |Haste2-G                      |528F2A|      |      |0352   |
+|Cave of Wonders: Hidden Room    |Puppies (46-48)               |528F2C|      |      |0104   |
+|Aladdin's House                 |Scissors-G 1                  |528F2E|      |      |0882   |
+|Aladdin's House                 |Megalixir                     |528F30|      |      |0080   |
+|Cave of Wonders: Entrance       |Ifrit Belt                    |528F32|      |      |09DE   |
 
 ## Halloween Town
 
 |Location                 |Item                          |Steam |Epic  |PS2   |Default|
 |:------------------------|:-----------------------------|:----:|:----:|:----:|:-----:|
-|Moonlight Hill           |Puppies (67-69)               |528FBE|      |      |       |
-|Bridge                   |Flare-G                       |528FC0|      |      |       |
-|Graveyard                |Jack-in-the-Box               |528FC2|      |      |       |
-|Bridge                   |Defense Up                    |528FC4|      |      |       |
-|Cemetery                 |Dark Matter                   |528FC6|      |      |       |
-|Cemetery                 |Puppies (64-66)               |528FC8|      |      |       |
-|Cemetery                 |Scissors-G 2                  |528FCA|      |      |       |
-|Oogie's Manor            |Orichalcum                    |528FCC|      |      |       |
-|Oogie's Manor            |Mega-Ether                    |528FCE|      |      |       |
-|Oogie's Manor            |Puppies (40-42)               |528FD0|      |      |       |
-|Oogie's Manor            |Mythril Shard                 |528FD2|      |      |       |
-|Guillotine Square        |Power Up                      |528FD4|      |      |       |
-|Guillotine Square        |Elixir                        |528FD6|      |      |       |
-|Oogie's Manor Outside    |Ether                         |528FD8|      |      |       |
-|Oogie's Manor Inside     |Ether                         |528FDA|      |      |       |
-|Bridge                   |Meteor-G                      |528FF0|      |      |       |
-|Cemetery                 |Holy-G                        |528FF2|      |      |       |
-|Guillotine Square        |Thundara-G                    |528FF4|      |      |       |
-|Guillotine Square        |Puppies (70-72)               |528FF6|      |      |       |
+|Moonlight Hill           |Puppies (67-69)               |528FBE|      |      |0174   |
+|Bridge                   |Flare-G                       |528FC0|      |      |0072   |
+|Graveyard                |Jack-in-the-Box               |528FC2|      |      |0E40   |
+|Bridge                   |Defense Up                    |528FC4|      |      |0990   |
+|Cemetery                 |Dark Matter                   |528FC6|      |      |0A0E   |
+|Cemetery                 |Puppies (64-66)               |528FC8|      |      |0164   |
+|Cemetery                 |Scissors-G 2                  |528FCA|      |      |0892   |
+|Oogie's Manor            |Orichalcum                    |528FCC|      |      |09FE   |
+|Oogie's Manor            |Mega-Ether                    |528FCE|      |      |0070   |
+|Oogie's Manor            |Puppies (40-42)               |528FD0|      |      |00E4   |
+|Oogie's Manor            |Mythril Shard                 |528FD2|      |      |0FD0   |
+|Guillotine Square        |Power Up                      |528FD4|      |      |0980   |
+|Guillotine Square        |Elixir                        |528FD6|      |      |0040   |
+|Oogie's Manor Outside    |Ether                         |528FD8|      |      |0030   |
+|Oogie's Manor Inside     |Ether                         |528FDA|      |      |0030   |
+|Bridge                   |Meteor-G                      |528FF0|      |      |03E2   |
+|Cemetery                 |Holy-G                        |528FF2|      |      |0082   |
+|Guillotine Square        |Thundara-G                    |528FF4|      |      |03B2   |
+|Guillotine Square        |Puppies (70-72)               |528FF6|      |      |0184   |
 
 ## Olympus Coliseum
 
 |Location                 |Item                          |Steam |Epic  |PS2   |Default|
 |:------------------------|:-----------------------------|:----:|:----:|:----:|:-----:|
-|Gates                    |Mega-Potion                   |528FFA|      |      |       |
-|Gates                    |Puppies (22-24)               |528FFC|      |      |       |
-|Gates                    |Mythril Shard                 |528FFE|      |      |       |
-|Gates                    |Violetta                      |529000|      |      |       |
-|Gates                    |Holy-G                        |529002|      |      |       |
-|Gates                    |Shiva Belt                    |529004|      |      |       |
+|Gates                    |Mega-Potion                   |528FFA|      |      |0060   |
+|Gates                    |Puppies (22-24)               |528FFC|      |      |0084   |
+|Gates                    |Mythril Shard                 |528FFE|      |      |055E   |
+|Gates                    |Violetta                      |529000|      |      |056E   |
+|Gates                    |Holy-G                        |529002|      |      |0082   |
+|Gates                    |Shiva Belt                    |529004|      |      |09AE   |
 
 ## Monstro
 
 |Location                 |Item                          |Steam |Epic  |PS2   |Default|
 |:------------------------|:-----------------------------|:----:|:----:|:----:|:-----:|
-|Chamber 6                |Megalixir                     |528F44|      |      |       |
-|Chamber 6                |Torn Page 2                   |528F46|      |      |       |
-|Chamber 6                |Mythril                       |528F48|      |      |       |
-|Chamber 6                |Puppies (76-78)               |528F4A|      |      |       |
-|Mouth                    |High Jump                     |529016|      |      |       |
-|Mouth                    |Cottage                       |529018|      |      |       |
-|Mouth                    |Puppies (73-75)               |52901A|      |      |       |
-|Mouth                    |Scan-G 2                      |52901C|      |      |       |
-|Mouth                    |Mythril Shard                 |52901E|      |      |       |
-|Chamber 2                |Cottage                       |529026|      |      |       |
-|Chamber 2                |Megalixir                     |529028|      |      |       |
-|Chamber 5                |Mythril                       |529034|      |      |       |
-|Chamber 3                |Mega-Ether                    |529036|      |      |       |
-|Chamber 3                |Puppies (55-57)               |529038|      |      |       |
-|Chamber 3                |Osmose-G 2                    |52903A|      |      |       |
-|Chamber 3                |Flare-G                       |52903C|      |      |       |
-|Mouth                    |Watergleam                    |52904A|      |      |       |
-|Chamber 5                |Puppies (79-81)               |52904C|      |      |       |
-|Chamber 5                |Mega-Ether                    |52904E|      |      |       |
-|Chamber 5                |Thundaga-G                    |529050|      |      |       |
-|Chamber 6                |Dark Matter                   |52915A|      |      |       |
+|Chamber 6                |Megalixir                     |528F44|      |      |0080   |
+|Chamber 6                |Torn Page 2                   |528F46|      |      |0D50   |
+|Chamber 6                |Mythril                       |528F48|      |      |029E   |
+|Chamber 6                |Puppies (76-78)               |528F4A|      |      |01A4   |
+|Mouth                    |High Jump                     |529016|      |      |027E   |
+|Mouth                    |Cottage                       |529018|      |      |0900   |
+|Mouth                    |Puppies (73-75)               |52901A|      |      |0194   |
+|Mouth                    |Scan-G 2                      |52901C|      |      |0332   |
+|Mouth                    |Mythril Shard                 |52901E|      |      |057E   |
+|Chamber 2                |Cottage                       |529026|      |      |0900   |
+|Chamber 2                |Megalixir                     |529028|      |      |0080   |
+|Chamber 5                |Mythril                       |529034|      |      |0FE0   |
+|Chamber 3                |Mega-Ether                    |529036|      |      |0070   |
+|Chamber 3                |Puppies (55-57)               |529038|      |      |0134   |
+|Chamber 3                |Osmose-G 2                    |52903A|      |      |02F2   |
+|Chamber 3                |Flare-G                       |52903C|      |      |0072   |
+|Mouth                    |Watergleam                    |52904A|      |      |02BE   |
+|Chamber 5                |Puppies (79-81)               |52904C|      |      |01B4   |
+|Chamber 5                |Mega-Ether                    |52904E|      |      |0070   |
+|Chamber 5                |Thundaga-G                    |529050|      |      |03C2   |
+|Chamber 6                |Dark Matter                   |52915A|      |      |09EE   |
 
 ## Neverland
 
 |Location                 |Item                          |Steam |Epic  |PS2   |Default|
 |:------------------------|:-----------------------------|:----:|:----:|:----:|:-----:|
-|Pirate Ship              |Puppies (43-45)               |529052|      |      |       |
-|Pirate Ship              |Orichalcum                    |529054|      |      |       |
-|Ship: Hold               |Orichalcum                    |529056|      |      |       |
-|Ship: Hold               |Dark Matter                   |529058|      |      |       |
-|Ship: Galley             |Meteor-G                      |52905A|      |      |       |
-|Ship: Cabin              |Protera Chain                 |52905C|      |      |       |
-|Ship: Hold               |Puppies (82-84)               |52905E|      |      |       |
-|Clock Tower              |Flare-G                       |529086|      |      |       |
-|Ship: Hold               |Paper-G 1                     |529088|      |      |       |
-|Ship: Hold               |Puppies (85-87)               |52908A|      |      |       |
-|Captain's Cabin          |Puppies (88-90)               |52908C|      |      |       |
+|Pirate Ship              |Puppies (43-45)               |529052|      |      |00F4   |
+|Pirate Ship              |Orichalcum                    |529054|      |      |0A2E   |
+|Ship: Hold               |Orichalcum                    |529056|      |      |0FF0   |
+|Ship: Hold               |Dark Matter                   |529058|      |      |0A1E   |
+|Ship: Galley             |Meteor-G                      |52905A|      |      |03E2   |
+|Ship: Cabin              |Protera Chain                 |52905C|      |      |078E   |
+|Ship: Hold               |Puppies (82-84)               |52905E|      |      |01C4   |
+|Clock Tower              |Flare-G                       |529086|      |      |0072   |
+|Ship: Hold               |Paper-G 1                     |529088|      |      |08A2   |
+|Ship: Hold               |Puppies (85-87)               |52908A|      |      |01D4   |
+|Captain's Cabin          |Puppies (88-90)               |52908C|      |      |01E4   |
 
 ## Hollow Bastion
 
 |Location                 |Item                          |Steam |Epic  |PS2   |Default|
 |:------------------------|:-----------------------------|:----:|:----:|:----:|:-----:|
-|Rising Falls             |Life-G                        |52908E|      |      |       |
-|Rising Falls             |Meteor-G                      |529090|      |      |       |
-|Rising Falls             |Defense Up                    |529092|      |      |       |
-|Rising Falls             |Puppies (91-93)               |529094|      |      |       |
-|Rising Falls             |Blizzara Ring                 |529096|      |      |       |
-|Rising Falls             |Megalixir                     |529098|      |      |       |
-|Castle Gates             |Puppies (94-96)               |52909A|      |      |       |
-|Castle Gates             |Orichalcum                    |52909C|      |      |       |
-|Castle Gates             |Haste2-G                      |52909E|      |      |       |
-|Great Crest              |Orichalcum                    |5290A0|      |      |       |
-|Great Crest              |Thundaga-G                    |5290A2|      |      |       |
-|High Tower               |Osmose-G 2                    |5290A4|      |      |       |
-|High Tower               |Thundara Ring                 |5290A6|      |      |       |
-|High Tower               |Megalixir                     |5290A8|      |      |       |
-|Entrance Hall            |AP Up                         |5290AA|      |      |       |
-|Library                  |Ultima-G                      |5290AC|      |      |       |
-|Lift Stop                |Ramuh Belt                    |5290B6|      |      |       |
-|Lift Stop                |Osmose-G 1                    |5290B8|      |      |       |
-|Lift Stop                |Royal Crown                   |5290BA|      |      |       |
-|Lift Stop                |Puppies (97-99)               |5290BC|      |      |       |
-|Lift Stop                |Orichalcum                    |5290BE|      |      |       |
-|Base Level               |Mythril                       |5290C0|      |      |       |
-|Base Level               |Paper-G 2                     |5290C2|      |      |       |
-|Base Level               |Thundara-G                    |5290C4|      |      |       |
-|Waterway                 |Fira Ring                     |5290C6|      |      |       |
-|Waterway                 |Dark Matter                   |5290C8|      |      |       |
-|Waterway                 |Thundaga-G                    |5290CA|      |      |       |
-|Dungeon                  |Ultima-G                      |5290CC|      |      |       |
-|Dungeon                  |Thundaga-G                    |5290CE|      |      |       |
-|Grand Hall               |Dark Matter                   |5290DE|      |      |       |
-|Grand Hall               |Oblivion                      |5290E0|      |      |       |
-|Grand Hall               |Puppies (61-63)               |5290E2|      |      |       |
-|Rising Falls             |Thundaga-G                    |5290E6|      |      |       |
+|Rising Falls             |Life-G                        |52908E|      |      |0022   |
+|Rising Falls             |Meteor-G                      |529090|      |      |03E2   |
+|Rising Falls             |Defense Up                    |529092|      |      |058E   |
+|Rising Falls             |Puppies (91-93)               |529094|      |      |01F4   |
+|Rising Falls             |Blizzara Ring                 |529096|      |      |079E   |
+|Rising Falls             |Megalixir                     |529098|      |      |0080   |
+|Castle Gates             |Puppies (94-96)               |52909A|      |      |0204   |
+|Castle Gates             |Orichalcum                    |52909C|      |      |059E   |
+|Castle Gates             |Haste2-G                      |52909E|      |      |0352   |
+|Great Crest              |Orichalcum                    |5290A0|      |      |0FF0   |
+|Great Crest              |Thundaga-G                    |5290A2|      |      |03C2   |
+|High Tower               |Osmose-G 2                    |5290A4|      |      |02F2   |
+|High Tower               |Thundara Ring                 |5290A6|      |      |05AE   |
+|High Tower               |Megalixir                     |5290A8|      |      |0080   |
+|Entrance Hall            |AP Up                         |5290AA|      |      |05BE   |
+|Library                  |Ultima-G                      |5290AC|      |      |03F2   |
+|Lift Stop                |Ramuh Belt                    |5290B6|      |      |0A3E   |
+|Lift Stop                |Osmose-G 1                    |5290B8|      |      |02E2   |
+|Lift Stop                |Royal Crown                   |5290BA|      |      |0A4E   |
+|Lift Stop                |Puppies (97-99)               |5290BC|      |      |0214   |
+|Lift Stop                |Orichalcum                    |5290BE|      |      |0FF0   |
+|Base Level               |Mythril                       |5290C0|      |      |0FE0   |
+|Base Level               |Paper-G 2                     |5290C2|      |      |08B2   |
+|Base Level               |Thundara-G                    |5290C4|      |      |03B2   |
+|Waterway                 |Fira Ring                     |5290C6|      |      |07AE   |
+|Waterway                 |Dark Matter                   |5290C8|      |      |0A5E   |
+|Waterway                 |Thundaga-G                    |5290CA|      |      |03C2   |
+|Dungeon                  |Ultima-G                      |5290CC|      |      |03F2   |
+|Dungeon                  |Thundaga-G                    |5290CE|      |      |03C2   |
+|Grand Hall               |Dark Matter                   |5290DE|      |      |0A6E   |
+|Grand Hall               |Oblivion                      |5290E0|      |      |031E   |
+|Grand Hall               |Puppies (61-63)               |5290E2|      |      |0154   |
+|Rising Falls             |Thundaga-G                    |5290E6|      |      |03C2   |
 
 ## End of the World
 
 |Location                           |Item                          |Steam |Epic  |PS2   |Default|
 |:----------------------------------|:-----------------------------|:----:|:----:|:----:|:-----:|
-|Final Dimension                    |Mythril Shard 1               |5290E8|      |      |       |
-|Final Dimension                    |Mega Potion                   |5290EC|      |      |       |
-|Final Dimension                    |Elixir                        |5290F0|      |      |       |
-|Final Dimension                    |Mythril Shard 2               |5290F2|      |      |       |
-|Final Dimension                    |Cottage                       |5290F6|      |      |       |
-|Giant Crevasse                     |Full-Life-G                   |5290FC|      |      |       |
-|Giant Crevasse                     |Meteor Strike                 |5290FE|      |      |       |
-|Giant Crevasse                     |Drill-G                       |529100|      |      |       |
-|Giant Crevasse                     |Dark Matter                   |529102|      |      |       |
-|Giant Crevasse                     |Ultima-G                      |529104|      |      |       |
-|World Terminus: Traverse Town      |Spirit Gem                    |529106|      |      |       |
-|World Terminus: Wonderland         |Thunder Gem                   |529108|      |      |       |
-|World Terminus: Olympus Coliseum   |Frost Gem                     |52910A|      |      |       |
-|World Terminus: Deep Jungle        |Bright Gem                    |52910C|      |      |       |
-|World Terminus: Agrabah            |Blaze Gem                     |52910E|      |      |       |
-|World Terminus: Atlantica          |AP Up                         |529110|      |      |       |
-|World Terminus: Halloween Town     |Lucid Gem                     |529112|      |      |       |
-|World Terminus: Neverland          |Mighty Shield                 |529114|      |      |       |
-|World Terminus: Hundred Acre Wood  |Megalixir                     |529116|      |      |       |
-|World Terminus: Hollow Bastion     |Elixir                        |529118|      |      |       |
-|Final Rest                         |Megalixir                     |52911A|      |      |       |
+|Final Dimension                    |Mythril Shard 1               |5290E8|      |      |07BE   |
+|Final Dimension                    |Mega Potion                   |5290EC|      |      |07DE   |
+|Final Dimension                    |Elixir                        |5290F0|      |      |07FE   |
+|Final Dimension                    |Mythril Shard 2               |5290F2|      |      |080E   |
+|Final Dimension                    |Cottage                       |5290F6|      |      |082E   |
+|Giant Crevasse                     |Full-Life-G                   |5290FC|      |      |0032   |
+|Giant Crevasse                     |Meteor Strike                 |5290FE|      |      |0A8E   |
+|Giant Crevasse                     |Drill-G                       |529100|      |      |08D2   |
+|Giant Crevasse                     |Dark Matter                   |529102|      |      |0A7E   |
+|Giant Crevasse                     |Ultima-G                      |529104|      |      |03F2   |
+|World Terminus: Traverse Town      |Spirit Gem                    |529106|      |      |087E   |
+|World Terminus: Wonderland         |Thunder Gem                   |529108|      |      |088E   |
+|World Terminus: Olympus Coliseum   |Frost Gem                     |52910A|      |      |089E   |
+|World Terminus: Deep Jungle        |Bright Gem                    |52910C|      |      |08AE   |
+|World Terminus: Agrabah            |Blaze Gem                     |52910E|      |      |08BE   |
+|World Terminus: Atlantica          |AP Up                         |529110|      |      |09A0   |
+|World Terminus: Halloween Town     |Lucid Gem                     |529112|      |      |08CE   |
+|World Terminus: Neverland          |Mighty Shield                 |529114|      |      |08DE   |
+|World Terminus: Hundred Acre Wood  |Megalixir                     |529116|      |      |0080   |
+|World Terminus: Hollow Bastion     |Elixir                        |529118|      |      |08EE   |
+|Final Rest                         |Megalixir                     |52911A|      |      |0080   |
 
 # Rewards
 
