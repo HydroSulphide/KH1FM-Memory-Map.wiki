@@ -4,12 +4,12 @@
 
 Every treasure entry is 2 bytes long. The first nibble is always 0, the second and third nibble is the item ID and the fourth nibble is the item type.
 Following types are used:
-|Treasure Entry (2 bytes)|Treasure Type|Link to ID List                                                                |
-|:----------------------:|:------------|:-----------------------------------------------------------------------------:|
-|XXX0                    |Item         |[Item-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Item-ID)      |
-|XXX2                    |Gummi        |[Gummi-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Gummi-ID)    |
-|XXX4                    |Puppies      |-                                                                              |
-|XXXE                    |Reward       |-                                                                              |
+|Treasure Entry (2 bytes)|Treasure Type|Link to ID List                                                                                |
+|:----------------------:|:------------|:---------------------------------------------------------------------------------------------:|
+|XXX0                    |Item         |[Item-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Item-ID)                      |
+|XXX2                    |Gummi        |[Gummi-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Gummi-ID)                    |
+|XXX4                    |Puppies      |-                                                                                              |
+|XXXE                    |Reward       |[Reward-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Treasures-&-Rewards#rewards)|
 
 ## Destiny Islands
 
@@ -293,7 +293,7 @@ Following types are used:
 |XX11                    |Ability (Donald)|[Ability-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Ability-ID)|
 |XX21                    |Ability (Goofy) |[Ability-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Ability-ID)|
 |XXB1                    |Ability (Shared)|[Ability-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Ability-ID)|
-|XXF0                    |Item            |[Item-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Item-ID)      |                                                    
+|XXF0                    |Item            |[Item-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Item-ID)      |
 
 |Reward                        |Description                                            |Steam  |Epic   |PS2    |Default|
 |:-----------------------------|:------------------------------------------------------|:-----:|:-----:|:-----:|:-----:|
