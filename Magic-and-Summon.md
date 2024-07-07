@@ -140,10 +140,10 @@ end
 
 function _OnFrame()
     if ReadInt(isSteamVersion) == 0x41455453 then
-	WriteByte(GlobalConstants:GetMacigDamage().FIRE, fireDamage)
-	WriteByte(GlobalConstants:GetMacigDamage().GRAVITY, gravityDamage)
-	WriteByte(GlobalConstants:GetMacigDamage().STOPRA, stopraDuration)
-	WriteByte(GlobalConstants:GetMacigDamage().AEROGA, aerogaDuration)
+	WriteByte(GlobalConstants:GetMagicDamage().FIRE, fireDamage)
+	WriteByte(GlobalConstants:GetMagicDamage().GRAVITY, gravityDamage)
+	WriteByte(GlobalConstants:GetMagicDamage().STOPRA, stopraDuration)
+	WriteByte(GlobalConstants:GetMagicDamage().AEROGA, aerogaDuration)
     end
 end
 ```
