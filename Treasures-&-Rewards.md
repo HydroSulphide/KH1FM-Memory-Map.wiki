@@ -341,24 +341,24 @@ Following types are used:
 |Elixir                        |Traverse Town: Green Room (2)                          |2D2F468|       |       |       |
 |AP Up                         |Traverse Town: Mystical House (1)                      |2D2F46A|       |       |       |
 |Orichalcum                    |Traverse Town: Secret Waterway (1)                     |2D2F46C|       |       |       |
-|Wonderland Camping Set        |Rabbit Hole                                            |2D2F46E|       |       |       |
-|Wonderland Mega-Potion        |Rabbit Hole                                            |2D2F470|       |       |       |
-|Wonderland Megalixir          |Rabbit Hole                                            |2D2F472|       |       |       |
-|Wonderland Mythril Shard      |Bizarre Room Upright                                   |2D2F474|       |       |       |
-|Wonderland Orichalcum         |Lotus Forest                                           |2D2F476|       |       |       |
-|Wonderland Lady Luck          |Lotus Forest                                           |2D2F478|       |       |       |
-|Deep Jungle Mega-Potion       |Tree House                                             |2D2F47A|       |       |       |
-|Deep Jungle Protect Chain     |Tree House                                             |2D2F47C|       |       |       |
-|Deep Jungle Orichalcum        |Cavern of Hearts                                       |2D2F47E|       |       |       |
-|Hundred Acre Wood Mythril Shard|Bouncing Spot                                          |2D2F480|       |       |       |
-|Hundred Acre Wood AP Up       |Bouncing Spot                                          |2D2F482|       |       |       |
-|Agrabah Cottage               |Plaza                                                  |2D2F484|       |       |       |
-|Agrabah Fire Ring             |Bazaar                                                 |2D2F486|       |       |       |
-|Agrabah Mythril               |Main Street                                            |2D2F488|       |       |       |
-|Agrabah AP Up                 |Storage Room                                           |2D2F48A|       |       |       |
-|Agrabah Elixir                |Cave of Wonders: Bottomless Hall                       |2D2F48C|       |       |       |
-|Agrabah Mega-Potion           |Cave of Wonders: Bottomless Hall                       |2D2F48E|       |       |       |
-|Agrabah Protera Chain         |Cave of Wonders: Dark Chamber                          |2D2F490|       |       |       |
+|Camping Set                   |Wonderland: Rabbit Hole (2)                            |2D2F46E|       |       |       |
+|Mega-Potion                   |Wonderland: Rabbit Hole (3)                            |2D2F470|       |       |       |
+|Megalixir                     |Wonderland: Rabbit Hole (4)                            |2D2F472|       |       |       |
+|Mythril Shard                 |Wonderland: Bizarre Room Upright (1)                   |2D2F474|       |       |       |
+|Orichalcum                    |Wonderland: Lotus Forest (3)                           |2D2F476|       |       |       |
+|Lady Luck                     |Wonderland: Lotus Forest (6)                           |2D2F478|       |       |       |
+|Mega-Potion                   |Deep Jungle: Tree House (1)                            |2D2F47A|       |       |       |
+|Protect Chain                 |Deep Jungle: Tree House (2)                            |2D2F47C|       |       |       |
+|Orichalcum                    |Deep Jungle: Cavern of Hearts (1)                      |2D2F47E|       |       |       |
+|Mythril Shard                 |Hundred Acre Wood: Bouncing Spot (1)                   |2D2F480|       |       |       |
+|AP Up                         |Hundred Acre Wood: Bouncing Spot (3)                   |2D2F482|       |       |       |
+|Cottage                       |Agrabah: Plaza (3)                                     |2D2F484|       |       |       |
+|Fire Ring                     |Agrabah: Bazaar (2)                                    |2D2F486|       |       |       |
+|Mythril                       |Agrabah: Main Street (3)                               |2D2F488|       |       |       |
+|AP Up                         |Agrabah: Storage Room (1)                              |2D2F48A|       |       |       |
+|Elixir                        |Agrabah: Cave of Wonders: Bottomless Hall (2)          |2D2F48C|       |       |       |
+|Mega-Potion                   |Agrabah: Cave of Wonders: Bottomless Hall (3)          |2D2F48E|       |       |       |
+|Protera Chain                 |Agrabah: Cave of Wonders: Dark Chamber (1)             |2D2F490|       |       |       |
 |Olympus Coliseum Mythril Shard|Gates                                                  |2D2F492|       |       |       |
 |Olympus Coliseum Violetta     |Gates                                                  |2D2F494|       |       |       |
 |Monstro Mythril Shard         |Mouth                                                  |2D2F496|       |       |       |
