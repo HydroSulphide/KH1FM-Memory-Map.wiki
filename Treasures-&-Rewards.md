@@ -302,155 +302,155 @@ How the conversion from treasure (with least significant nibble equals 0xE) to r
 * The default value at 0x2D2F4B4 = 0x11F0 
 * 0x11F0 means an item with ID 11, which is Protect Chain.
 
-|Reward                        |Description                                            |Steam  |Epic   |PS2    |Default|
-|:-----------------------------|:------------------------------------------------------|:-----:|:-----:|:-----:|:-----:|
-|Elixir                        |Leon Fight (Traverse Town)                             |2D2F3E8|       |       |04F0   |
-|Dodge Roll                    |Goofy (Traverse Town)                                  |2D2F3EA|       |       |1601   |
-|Mermaid Kick                  |Ursula                                                 |2D2F404|       |       |02B1   |
-|Glide                         |Neverland                                              |2D2F406|       |       |03B1   |
-|Superglide                    |Chernabog                                              |2D2F408|       |       |04B1   |
-|Fireglow                      |Dragon Maleficent                                      |2D2F40A|       |       |D0F0   |
-|Earthshine                    |Leon Waterway                                          |2D2F40C|       |       |D1F0   |
-|Jungle King                   |Deep Jungle                                            |2D2F40E|       |       |56F0   |
-|Three Wishes                  |Agrabah                                                |2D2F410|       |       |57F0   |
-|Fairy Harp                    |Neverland                                              |2D2F412|       |       |58F0   |
-|Pumpkinhead                   |Halloween Town                                         |2D2F414|       |       |59F0   |
-|Crabclaw                      |Atlantica                                              |2D2F416|       |       |5AF0   |
-|Divine Rose                   |Belle                                                  |2D2F418|       |       |5BF0   |
-|Lionheart                     |Hades Cup Cloud & Leon                                 |2D2F41A|       |       |5EF0   |
-|Metal Chocobo                 |Hercules Cup Cloud                                     |2D2F41C|       |       |5FF0   |
-|Oathkeeper                    |Kairi                                                  |2D2F41E|       |       |60F0   |
-|Genji Shield                  |Hades Cup Yuffie                                       |2D2F420|       |       |7FF0   |
-|Herc's Shield                 |Hercules Cup                                           |2D2F422|       |       |80F0   |
-|Sonic Blade                   |Cloud                                                  |2D2F424|       |       |0B01   |
-|Raven's Claw                  |Neverland Shadow Sora Fight                            |2D2F426|       |       |36F0   |
-|Strike Raid                   |Pegasus Cup                                            |2D2F428|       |       |0D01   |
-|Ragnarok                      |Riku Ansem                                             |2D2F42A|       |       |0E01   |
-|Trinity Limit                 |Hades Cup                                              |2D2F42C|       |       |0F01   |
-|Ars Arcanum                   |Captain Hook                                           |2D2F42E|       |       |0C01   |
-|Donald Cheer                  |Maleficent                                             |2D2F430|       |       |1011   |
-|Goofy Cheer                   |Parasite Cage                                          |2D2F432|       |       |1021   |
-|Lord Fortune                  |Fairy Godmother (All Summons)                          |2D2F434|       |       |6FF0   |
-|High Jump                     |Monstro: Mouth (1)                                     |2D2F436|       |       |01B1   |
-|Watergleam                    |Monstro: Mouth (6)                                     |2D2F438|       |       |CEF0   |
-|Mythril                       |Monstro: Chamber 6 (3)                                 |2D2F43A|       |       |FEF0   |
-|Naturespark                   |Torn Page 1                                            |2D2F43C|       |       |CFF0   |
-|Mythril Shard                 |Torn Page 2                                            |2D2F43E|       |       |FDF0   |
-|Mythril                       |Torn Page 4                                            |2D2F440|       |       |FEF0   |
-|EXP Ring                      |Torn Page 5                                            |2D2F442|       |       |3AF0   |
-|Sora Cheer                    |Hundred Acre Wood Records                              |2D2F444|       |       |1001   |
-|Dream Shield                  |Merlin (All Magic Arts)                                |2D2F446|       |       |81F0   |
-|Olympia                       |Phil, Pegasus and Hercules Cup                         |2D2F448|       |       |5DF0   |
-|Oblivion                      |Hollow Bastion: Grand Hall (2)                         |2D2F44A|       |       |61F0   |
-|Mythril                       |Wonderland: Tea Party Garden (4)                       |2D2F44C|       |       |FEF0   |
-|Wishing Star                  |Traverse Town: Gepetto's House (1)                     |2D2F44E|       |       |62F0   |
-|Mythril Shard                 |42 Puppies                                             |2D2F450|       |       |FDF0   |
-|Megalixir                     |60 Puppies                                             |2D2F452|       |       |08F0   |
-|Orichalcum                    |72 Puppies                                             |2D2F454|       |       |FFF0   |
-|Tech Boost                    |90 Puppies                                             |2D2F456|       |       |3C01   |
-|Brave Warrior                 |Guard Armor                                            |2D2F458|       |       |30F0   |
-|Ifrit's Horn                  |Trickmaster                                            |2D2F45A|       |       |31F0   |
-|Inferno Band                  |Cerberus                                               |2D2F45C|       |       |32F0   |
-|White Fang                    |Sabor                                                  |2D2F45E|       |       |33F0   |
-|Ray of Light                  |Pot Centipede                                          |2D2F460|       |       |34F0   |
-|Holy Circlet                  |Oogie Boogie                                           |2D2F462|       |       |35F0   |
-|Omega Arts                    |Behemoth (Hollow Bastion)                              |2D2F464|       |       |37F0   |
-|Defense UP                    |Traverse Town: First District (1)                      |2D2F466|       |       |99F0   |
-|Elixir                        |Traverse Town: Green Room (2)                          |2D2F468|       |       |04F0   |
-|AP Up                         |Traverse Town: Mystical House (1)                      |2D2F46A|       |       |9AF0   |
-|Orichalcum                    |Traverse Town: Secret Waterway (1)                     |2D2F46C|       |       |FFF0   |
-|Camping Set                   |Wonderland: Rabbit Hole (2)                            |2D2F46E|       |       |8FF0   |
-|Mega-Potion                   |Wonderland: Rabbit Hole (3)                            |2D2F470|       |       |06F0   |
-|Megalixir                     |Wonderland: Rabbit Hole (4)                            |2D2F472|       |       |08F0   |
-|Mythril Shard                 |Wonderland: Bizarre Room Upright (1)                   |2D2F474|       |       |FDF0   |
-|Orichalcum                    |Wonderland: Lotus Forest (3)                           |2D2F476|       |       |FFF0   |
-|Lady Luck                     |Wonderland: Lotus Forest (6)                           |2D2F478|       |       |62F0   |
-|Mega-Potion                   |Deep Jungle: Tree House (1)                            |2D2F47A|       |       |06F0   |
-|Protect Chain                 |Deep Jungle: Tree House (2)                            |2D2F47C|       |       |11F0   |
-|Orichalcum                    |Deep Jungle: Cavern of Hearts (1)                      |2D2F47E|       |       |FFF0   |
-|Mythril Shard                 |Hundred Acre Wood: Bouncing Spot (1)                   |2D2F480|       |       |FDF0   |
-|AP Up                         |Hundred Acre Wood: Bouncing Spot (3)                   |2D2F482|       |       |9AF0   |
-|Cottage                       |Agrabah: Plaza (3)                                     |2D2F484|       |       |90F0   |
-|Fire Ring                     |Agrabah: Bazaar (2)                                    |2D2F486|       |       |14F0   |
-|Mythril                       |Agrabah: Main Street (3)                               |2D2F488|       |       |FEF0   |
-|AP Up                         |Agrabah: Storage Room (1)                              |2D2F48A|       |       |9AF0   |
-|Elixir                        |Agrabah: Cave of Wonders: Bottomless Hall (2)          |2D2F48C|       |       |04F0   |
-|Mega-Potion                   |Agrabah: Cave of Wonders: Bottomless Hall (3)          |2D2F48E|       |       |06F0   |
-|Protera Chain                 |Agrabah: Cave of Wonders: Dark Chamber (1)             |2D2F490|       |       |12F0   |
-|Mythril Shard                 |Olympus Coliseum: Gates (3)                            |2D2F492|       |       |FDF0   |
-|Violetta                      |Olympus Coliseum: Gates (4)                            |2D2F494|       |       |70F0   |
-|Mythril Shard                 |Monstro: Mouth (5)                                     |2D2F496|       |       |FDF0   |
-|Defense Up                    |Hollow Bastion: Rising Falls (3)                       |2D2F498|       |       |99F0   |
-|Orichalcum                    |Hollow Bastion: Castle Gates (2)                       |2D2F49A|       |       |FFF0   |
-|Thundara Ring                 |Hollow Bastion: High Tower (2)                         |2D2F49C|       |       |1BF0   |
-|AP Up                         |Hollow Bastion: Entrance Hall (1)                      |2D2F49E|       |       |9AF0   |
-|Spellbinder                   |Merlin (All Magic Tier 1)                              |2D2F4A0|       |       |5CF0   |
-|Dream Rod                     |Merlin (All Magic Tier 3)                              |2D2F4A2|       |       |71F0   |
-|Combo Plus                    |Phil Cup Solo                                          |2D2F4A4|       |       |0601   |
-|Orichalcum                    |Pegasus Cup Solo                                       |2D2F4A6|       |       |FFF0   |
-|Critical Plus                 |Hercules Cup Solo                                      |2D2F4A8|       |       |0801   |
-|Save The Queen                |Hades Cup Solo                                         |2D2F4AA|       |       |72F0   |
-|Tech Boost                    |Phil Cup Time                                          |2D2F4AC|       |       |3C01   |
-|Dark Matter                   |Pegasus Cup Time                                       |2D2F4AE|       |       |9CF0   |
-|Gravity Break                 |Hercules Cup Time                                      |2D2F4B0|       |       |3A01   |
-|Save The King                 |Hades Cup Time                                         |2D2F4B2|       |       |82F0   |
-|Protect Chain                 |Destiny Islands: Cove (1)                              |2D2F4B4|       |       |11F0   |
-|Cottage                       |Postcard 1                                             |2D2F4B6|       |       |90F0   |
-|Mythril Shard                 |Postcard 2                                             |2D2F4B8|       |       |FDF0   |
-|Mega-Potion                   |Postcard 3                                             |2D2F4BA|       |       |06F0   |
-|Mega-Ether                    |Postcard 4                                             |2D2F4BC|       |       |07F0   |
-|Mythril                       |Postcard 5                                             |2D2F4BE|       |       |FEF0   |
-|Elixir                        |Postcard 6                                             |2D2F4C0|       |       |04F0   |
-|Megalixir                     |Postcard 7                                             |2D2F4C2|       |       |08F0   |
-|Orichalcum                    |Postcard 8                                             |2D2F4C4|       |       |FFF0   |
-|AP Up                         |Postcard 9                                             |2D2F4C6|       |       |9AF0   |
-|Defense Up                    |Postcard 10                                            |2D2F4C8|       |       |99F0   |
-|Mythril                       |51 Puppies                                             |2D2F4CA|       |       |FEF0   |
-|Mega-Potion                   |Deep Jungle: Cliff (1)                                 |2D2F4CC|       |       |06F0   |
-|Mythril Shard                 |Deep Jungle: Cliff (2)                                 |2D2F4CE|       |       |FDF0   |
-|Elixir                        |Wonderland: Rabbit Hole (1)                            |2D2F4D0|       |       |04F0   |
-|Mithril                       |Deep Jungle: Tree House (3)                            |2D2F4D2|       |       |FEF0   |
-|Protera Chain                 |Agrabah: Palace Gates (1)                              |2D2F4D4|       |       |12F0   |
-|Thunder Ring                  |Agrabah: Cave of Wonders: Relic Chamber (2)            |2D2F4D6|       |       |1AF0   |
-|Protera Chain                 |Neverland: Ship: Cabin (1)                             |2D2F4D8|       |       |12F0   |
-|Blizzara Ring                 |Hollow Bastion: Rising Falls (5)                       |2D2F4DA|       |       |18F0   |
-|Fira Ring                     |Hollow Bastion: Waterway (1)                           |2D2F4DC|       |       |15F0   |
-|Mythril Shard 1               |End of the World: Final Dimension (1)                  |2D2F4DE|       |       |FDF0   |
-|Pretty Stone                  |End Of The World: Fight 1                              |2D2F4E0|       |       |E7F0   |
-|Mega Potion                   |End of the World: Final Dimension (2)                  |2D2F4E2|       |       |06F0   |
-|Mythril                       |End Of The World: Fight 2                              |2D2F4E4|       |       |FEF0   |
-|Elixir                        |End of the World: Final Dimension (3)                  |2D2F4E6|       |       |04F0   |
-|Mythril Shard 2               |End of the World: Final Dimension (4)                  |2D2F4E8|       |       |FDF0   |
-|Pretty Stone                  |End Of The World: Fight 3                              |2D2F4EA|       |       |E7F0   |
-|Cottage                       |End of the World: Final Dimension (5)                  |2D2F4EC|       |       |90F0   |
-|Gale                          |End Of The World: Fight 4                              |2D2F4EE|       |       |FCF0   |
-|AP Up                         |End Of The World: Fight 5                              |2D2F4F0|       |       |9AF0   |
-|Spirit Gem                    |World Terminus: Traverse Town (1)                      |2D2F4F6|       |       |EDF0   |
-|Thunder Gem                   |World Terminus: Wonderland (1)                         |2D2F4F8|       |       |F6F0   |
-|Frost Gem                     |World Terminus: Olympus Coliseum (1)                   |2D2F4FA|       |       |F4F0   |
-|Bright Gem                    |World Terminus: Deep Jungle (1)                        |2D2F4FC|       |       |F9F0   |
-|Blaze Gem                     |World Terminus: Agrabah (1)                            |2D2F4FE|       |       |F2F0   |
-|Lucid Gem                     |World Terminus: Halloween Town (1)                     |2D2F500|       |       |EAF0   |
-|Mighty Shield                 |World Terminus: Neverland (1)                          |2D2F502|       |       |84F0   |
-|Elixir                        |World Terminus: Hollow Bastion (1)                     |2D2F504|       |       |04F0   |
-|Diamond Dust                  |Ice Titan                                              |2D2F510|       |       |65F0   |
-|One-Winged Angel              |Sephiroth                                              |2D2F512|       |       |66F0   |
-|Zantetsuken                   |Kurt Zisa                                              |2D2F514|       |       |3B01   |
-|EXP Necklace                  |The Unknown                                            |2D2F516|       |       |3CF0   |
-|Encounter Plus                |Moogle (Synthesize 15 items)                           |2D2F518|       |       |3D01   |
-|Dark Matter                   |Wonderland: Tea Party Garden (3)                       |2D2F518|       |       |9CF0   |
-|Shiva Belt                    |Olympus Coliseum: Gates (6)                            |2D2F518|       |       |41F0   |
-|Dark Matter                   |Hundred Acre Wood: Bouncing Spot (2)                   |2D2F518|       |       |9CF0   |
-|Dark Matter                   |Agrabah: Main Street (2)                               |2D2F518|       |       |9CF0   |
-|Ifrit Belt                    |Agrabah: Cave of Wonders: Entrance (3)                 |2D2F518|       |       |40F0   |
-|Dark Matter                   |Monstro: Chamber 6 (5)                                 |2D2F518|       |       |9CF0   |
-|Orichalcum                    |Halloween Town: Oogie's Manor (1)                      |2D2F518|       |       |FFF0   |
-|Dark Matter                   |Halloween Town: Cemetery (1)                           |2D2F518|       |       |9CF0   |
-|Dark Matter                   |Neverland: Ship: Hold (2)                              |2D2F518|       |       |9CF0   |
-|Orichalcum                    |Neverland: Pirate Ship (2)                             |2D2F518|       |       |FFF0   |
-|Ramuh Belt                    |Hollow Bastion: Lift Stop (1)                          |2D2F518|       |       |42F0   |
-|Royal Crown                   |Hollow Bastion: Lift Stop (3)                          |2D2F518|       |       |45F0   |
-|Dark Matter                   |Hollow Bastion: Waterway (2)                           |2D2F518|       |       |9CF0   |
-|Dark Matter                   |Hollow Bastion: Grand Hall (1)                         |2D2F518|       |       |9CF0   |
-|Dark Matter                   |End of the World: Giant Crevasse (4)                   |2D2F518|       |       |9CF0   |
-|Meteor Strike                 |End of the World: Giant Crevasse (2)                   |2D2F518|       |       |74F0   |
+|ID |Reward                        |Description                                            |Steam  |Epic   |PS2    |Default|
+|:-:|:-----------------------------|:------------------------------------------------------|:-----:|:-----:|:-----:|:-----:|
+|00 |Elixir                        |Leon Fight (Traverse Town)                             |2D2F3E8|       |       |04F0   |
+|01 |Dodge Roll                    |Goofy (Traverse Town)                                  |2D2F3EA|       |       |1601   |
+|0E |Mermaid Kick                  |Ursula                                                 |2D2F404|       |       |02B1   |
+|0F |Glide                         |Neverland                                              |2D2F406|       |       |03B1   |
+|10 |Superglide                    |Chernabog                                              |2D2F408|       |       |04B1   |
+|11 |Fireglow                      |Dragon Maleficent                                      |2D2F40A|       |       |D0F0   |
+|12 |Earthshine                    |Leon Waterway                                          |2D2F40C|       |       |D1F0   |
+|13 |Jungle King                   |Deep Jungle                                            |2D2F40E|       |       |56F0   |
+|14 |Three Wishes                  |Agrabah                                                |2D2F410|       |       |57F0   |
+|15 |Fairy Harp                    |Neverland                                              |2D2F412|       |       |58F0   |
+|16 |Pumpkinhead                   |Halloween Town                                         |2D2F414|       |       |59F0   |
+|17 |Crabclaw                      |Atlantica                                              |2D2F416|       |       |5AF0   |
+|18 |Divine Rose                   |Belle                                                  |2D2F418|       |       |5BF0   |
+|19 |Lionheart                     |Hades Cup Cloud & Leon                                 |2D2F41A|       |       |5EF0   |
+|1A |Metal Chocobo                 |Hercules Cup Cloud                                     |2D2F41C|       |       |5FF0   |
+|1B |Oathkeeper                    |Kairi                                                  |2D2F41E|       |       |60F0   |
+|1C |Genji Shield                  |Hades Cup Yuffie                                       |2D2F420|       |       |7FF0   |
+|1D |Herc's Shield                 |Hercules Cup                                           |2D2F422|       |       |80F0   |
+|1E |Sonic Blade                   |Cloud                                                  |2D2F424|       |       |0B01   |
+|1F |Raven's Claw                  |Neverland Shadow Sora Fight                            |2D2F426|       |       |36F0   |
+|20 |Strike Raid                   |Pegasus Cup                                            |2D2F428|       |       |0D01   |
+|21 |Ragnarok                      |Riku Ansem                                             |2D2F42A|       |       |0E01   |
+|22 |Trinity Limit                 |Hades Cup                                              |2D2F42C|       |       |0F01   |
+|23 |Ars Arcanum                   |Captain Hook                                           |2D2F42E|       |       |0C01   |
+|24 |Donald Cheer                  |Maleficent                                             |2D2F430|       |       |1011   |
+|25 |Goofy Cheer                   |Parasite Cage                                          |2D2F432|       |       |1021   |
+|26 |Lord Fortune                  |Fairy Godmother (All Summons)                          |2D2F434|       |       |6FF0   |
+|27 |High Jump                     |Monstro: Mouth (1)                                     |2D2F436|       |       |01B1   |
+|28 |Watergleam                    |Monstro: Mouth (6)                                     |2D2F438|       |       |CEF0   |
+|29 |Mythril                       |Monstro: Chamber 6 (3)                                 |2D2F43A|       |       |FEF0   |
+|2A |Naturespark                   |Torn Page 1                                            |2D2F43C|       |       |CFF0   |
+|2B |Mythril Shard                 |Torn Page 2                                            |2D2F43E|       |       |FDF0   |
+|2C |Mythril                       |Torn Page 4                                            |2D2F440|       |       |FEF0   |
+|2D |EXP Ring                      |Torn Page 5                                            |2D2F442|       |       |3AF0   |
+|2E |Sora Cheer                    |Hundred Acre Wood Records                              |2D2F444|       |       |1001   |
+|2F |Dream Shield                  |Merlin (All Magic Arts)                                |2D2F446|       |       |81F0   |
+|30 |Olympia                       |Phil, Pegasus and Hercules Cup                         |2D2F448|       |       |5DF0   |
+|31 |Oblivion                      |Hollow Bastion: Grand Hall (2)                         |2D2F44A|       |       |61F0   |
+|32 |Mythril                       |Wonderland: Tea Party Garden (4)                       |2D2F44C|       |       |FEF0   |
+|33 |Wishing Star                  |Traverse Town: Gepetto's House (1)                     |2D2F44E|       |       |62F0   |
+|34 |Mythril Shard                 |42 Puppies                                             |2D2F450|       |       |FDF0   |
+|35 |Megalixir                     |60 Puppies                                             |2D2F452|       |       |08F0   |
+|36 |Orichalcum                    |72 Puppies                                             |2D2F454|       |       |FFF0   |
+|37 |Tech Boost                    |90 Puppies                                             |2D2F456|       |       |3C01   |
+|38 |Brave Warrior                 |Guard Armor                                            |2D2F458|       |       |30F0   |
+|39 |Ifrit's Horn                  |Trickmaster                                            |2D2F45A|       |       |31F0   |
+|3A |Inferno Band                  |Cerberus                                               |2D2F45C|       |       |32F0   |
+|3B |White Fang                    |Sabor                                                  |2D2F45E|       |       |33F0   |
+|3C |Ray of Light                  |Pot Centipede                                          |2D2F460|       |       |34F0   |
+|3D |Holy Circlet                  |Oogie Boogie                                           |2D2F462|       |       |35F0   |
+|3E |Omega Arts                    |Behemoth (Hollow Bastion)                              |2D2F464|       |       |37F0   |
+|3F |Defense UP                    |Traverse Town: First District (1)                      |2D2F466|       |       |99F0   |
+|40 |Elixir                        |Traverse Town: Green Room (2)                          |2D2F468|       |       |04F0   |
+|41 |AP Up                         |Traverse Town: Mystical House (1)                      |2D2F46A|       |       |9AF0   |
+|42 |Orichalcum                    |Traverse Town: Secret Waterway (1)                     |2D2F46C|       |       |FFF0   |
+|43 |Camping Set                   |Wonderland: Rabbit Hole (2)                            |2D2F46E|       |       |8FF0   |
+|44 |Mega-Potion                   |Wonderland: Rabbit Hole (3)                            |2D2F470|       |       |06F0   |
+|45 |Megalixir                     |Wonderland: Rabbit Hole (4)                            |2D2F472|       |       |08F0   |
+|46 |Mythril Shard                 |Wonderland: Bizarre Room Upright (1)                   |2D2F474|       |       |FDF0   |
+|47 |Orichalcum                    |Wonderland: Lotus Forest (3)                           |2D2F476|       |       |FFF0   |
+|48 |Lady Luck                     |Wonderland: Lotus Forest (6)                           |2D2F478|       |       |62F0   |
+|49 |Mega-Potion                   |Deep Jungle: Tree House (1)                            |2D2F47A|       |       |06F0   |
+|4A |Protect Chain                 |Deep Jungle: Tree House (2)                            |2D2F47C|       |       |11F0   |
+|4B |Orichalcum                    |Deep Jungle: Cavern of Hearts (1)                      |2D2F47E|       |       |FFF0   |
+|4C |Mythril Shard                 |Hundred Acre Wood: Bouncing Spot (1)                   |2D2F480|       |       |FDF0   |
+|4D |AP Up                         |Hundred Acre Wood: Bouncing Spot (3)                   |2D2F482|       |       |9AF0   |
+|4E |Cottage                       |Agrabah: Plaza (3)                                     |2D2F484|       |       |90F0   |
+|4F |Fire Ring                     |Agrabah: Bazaar (2)                                    |2D2F486|       |       |14F0   |
+|50 |Mythril                       |Agrabah: Main Street (3)                               |2D2F488|       |       |FEF0   |
+|51 |AP Up                         |Agrabah: Storage Room (1)                              |2D2F48A|       |       |9AF0   |
+|52 |Elixir                        |Agrabah: Cave of Wonders: Bottomless Hall (2)          |2D2F48C|       |       |04F0   |
+|53 |Mega-Potion                   |Agrabah: Cave of Wonders: Bottomless Hall (3)          |2D2F48E|       |       |06F0   |
+|54 |Protera Chain                 |Agrabah: Cave of Wonders: Dark Chamber (1)             |2D2F490|       |       |12F0   |
+|55 |Mythril Shard                 |Olympus Coliseum: Gates (3)                            |2D2F492|       |       |FDF0   |
+|56 |Violetta                      |Olympus Coliseum: Gates (4)                            |2D2F494|       |       |70F0   |
+|57 |Mythril Shard                 |Monstro: Mouth (5)                                     |2D2F496|       |       |FDF0   |
+|58 |Defense Up                    |Hollow Bastion: Rising Falls (3)                       |2D2F498|       |       |99F0   |
+|59 |Orichalcum                    |Hollow Bastion: Castle Gates (2)                       |2D2F49A|       |       |FFF0   |
+|5A |Thundara Ring                 |Hollow Bastion: High Tower (2)                         |2D2F49C|       |       |1BF0   |
+|5B |AP Up                         |Hollow Bastion: Entrance Hall (1)                      |2D2F49E|       |       |9AF0   |
+|5C |Spellbinder                   |Merlin (All Magic Tier 1)                              |2D2F4A0|       |       |5CF0   |
+|5D |Dream Rod                     |Merlin (All Magic Tier 3)                              |2D2F4A2|       |       |71F0   |
+|5E |Combo Plus                    |Phil Cup Solo                                          |2D2F4A4|       |       |0601   |
+|5F |Orichalcum                    |Pegasus Cup Solo                                       |2D2F4A6|       |       |FFF0   |
+|60 |Critical Plus                 |Hercules Cup Solo                                      |2D2F4A8|       |       |0801   |
+|61 |Save The Queen                |Hades Cup Solo                                         |2D2F4AA|       |       |72F0   |
+|62 |Tech Boost                    |Phil Cup Time                                          |2D2F4AC|       |       |3C01   |
+|63 |Dark Matter                   |Pegasus Cup Time                                       |2D2F4AE|       |       |9CF0   |
+|64 |Gravity Break                 |Hercules Cup Time                                      |2D2F4B0|       |       |3A01   |
+|65 |Save The King                 |Hades Cup Time                                         |2D2F4B2|       |       |82F0   |
+|66 |Protect Chain                 |Destiny Islands: Cove (1)                              |2D2F4B4|       |       |11F0   |
+|67 |Cottage                       |Postcard 1                                             |2D2F4B6|       |       |90F0   |
+|68 |Mythril Shard                 |Postcard 2                                             |2D2F4B8|       |       |FDF0   |
+|69 |Mega-Potion                   |Postcard 3                                             |2D2F4BA|       |       |06F0   |
+|6A |Mega-Ether                    |Postcard 4                                             |2D2F4BC|       |       |07F0   |
+|6B |Mythril                       |Postcard 5                                             |2D2F4BE|       |       |FEF0   |
+|6C |Elixir                        |Postcard 6                                             |2D2F4C0|       |       |04F0   |
+|6D |Megalixir                     |Postcard 7                                             |2D2F4C2|       |       |08F0   |
+|6E |Orichalcum                    |Postcard 8                                             |2D2F4C4|       |       |FFF0   |
+|6F |AP Up                         |Postcard 9                                             |2D2F4C6|       |       |9AF0   |
+|70 |Defense Up                    |Postcard 10                                            |2D2F4C8|       |       |99F0   |
+|71 |Mythril                       |51 Puppies                                             |2D2F4CA|       |       |FEF0   |
+|72 |Mega-Potion                   |Deep Jungle: Cliff (1)                                 |2D2F4CC|       |       |06F0   |
+|73 |Mythril Shard                 |Deep Jungle: Cliff (2)                                 |2D2F4CE|       |       |FDF0   |
+|74 |Elixir                        |Wonderland: Rabbit Hole (1)                            |2D2F4D0|       |       |04F0   |
+|75 |Mithril                       |Deep Jungle: Tree House (3)                            |2D2F4D2|       |       |FEF0   |
+|76 |Protera Chain                 |Agrabah: Palace Gates (1)                              |2D2F4D4|       |       |12F0   |
+|77 |Thunder Ring                  |Agrabah: Cave of Wonders: Relic Chamber (2)            |2D2F4D6|       |       |1AF0   |
+|78 |Protera Chain                 |Neverland: Ship: Cabin (1)                             |2D2F4D8|       |       |12F0   |
+|79 |Blizzara Ring                 |Hollow Bastion: Rising Falls (5)                       |2D2F4DA|       |       |18F0   |
+|7A |Fira Ring                     |Hollow Bastion: Waterway (1)                           |2D2F4DC|       |       |15F0   |
+|7B |Mythril Shard 1               |End of the World: Final Dimension (1)                  |2D2F4DE|       |       |FDF0   |
+|7C |Pretty Stone                  |End Of The World: Fight 1                              |2D2F4E0|       |       |E7F0   |
+|7D |Mega Potion                   |End of the World: Final Dimension (2)                  |2D2F4E2|       |       |06F0   |
+|7E |Mythril                       |End Of The World: Fight 2                              |2D2F4E4|       |       |FEF0   |
+|7F |Elixir                        |End of the World: Final Dimension (3)                  |2D2F4E6|       |       |04F0   |
+|80 |Mythril Shard 2               |End of the World: Final Dimension (4)                  |2D2F4E8|       |       |FDF0   |
+|81 |Pretty Stone                  |End Of The World: Fight 3                              |2D2F4EA|       |       |E7F0   |
+|82 |Cottage                       |End of the World: Final Dimension (5)                  |2D2F4EC|       |       |90F0   |
+|83 |Gale                          |End Of The World: Fight 4                              |2D2F4EE|       |       |FCF0   |
+|84 |AP Up                         |End Of The World: Fight 5                              |2D2F4F0|       |       |9AF0   |
+|87 |Spirit Gem                    |World Terminus: Traverse Town (1)                      |2D2F4F6|       |       |EDF0   |
+|88 |Thunder Gem                   |World Terminus: Wonderland (1)                         |2D2F4F8|       |       |F6F0   |
+|89 |Frost Gem                     |World Terminus: Olympus Coliseum (1)                   |2D2F4FA|       |       |F4F0   |
+|8A |Bright Gem                    |World Terminus: Deep Jungle (1)                        |2D2F4FC|       |       |F9F0   |
+|8B |Blaze Gem                     |World Terminus: Agrabah (1)                            |2D2F4FE|       |       |F2F0   |
+|8C |Lucid Gem                     |World Terminus: Halloween Town (1)                     |2D2F500|       |       |EAF0   |
+|8D |Mighty Shield                 |World Terminus: Neverland (1)                          |2D2F502|       |       |84F0   |
+|8E |Elixir                        |World Terminus: Hollow Bastion (1)                     |2D2F504|       |       |04F0   |
+|94 |Diamond Dust                  |Ice Titan                                              |2D2F510|       |       |65F0   |
+|95 |One-Winged Angel              |Sephiroth                                              |2D2F512|       |       |66F0   |
+|96 |Zantetsuken                   |Kurt Zisa                                              |2D2F514|       |       |3B01   |
+|97 |EXP Necklace                  |The Unknown                                            |2D2F516|       |       |3CF0   |
+|98 |Encounter Plus                |Moogle (Synthesize 15 items)                           |2D2F518|       |       |3D01   |
+|99 |Dark Matter                   |Wonderland: Tea Party Garden (3)                       |2D2F51A|       |       |9CF0   |
+|9A |Shiva Belt                    |Olympus Coliseum: Gates (6)                            |2D2F51C|       |       |41F0   |
+|9B |Dark Matter                   |Hundred Acre Wood: Bouncing Spot (2)                   |2D2F51E|       |       |9CF0   |
+|9C |Dark Matter                   |Agrabah: Main Street (2)                               |2D2F520|       |       |9CF0   |
+|9D |Ifrit Belt                    |Agrabah: Cave of Wonders: Entrance (3)                 |2D2F522|       |       |40F0   |
+|9E |Dark Matter                   |Monstro: Chamber 6 (5)                                 |2D2F524|       |       |9CF0   |
+|9F |Orichalcum                    |Halloween Town: Oogie's Manor (1)                      |2D2F526|       |       |FFF0   |
+|A0 |Dark Matter                   |Halloween Town: Cemetery (1)                           |2D2F528|       |       |9CF0   |
+|A1 |Dark Matter                   |Neverland: Ship: Hold (2)                              |2D2F52A|       |       |9CF0   |
+|A2 |Orichalcum                    |Neverland: Pirate Ship (2)                             |2D2F52C|       |       |FFF0   |
+|A3 |Ramuh Belt                    |Hollow Bastion: Lift Stop (1)                          |2D2F52E|       |       |42F0   |
+|A4 |Royal Crown                   |Hollow Bastion: Lift Stop (3)                          |2D2F530|       |       |45F0   |
+|A5 |Dark Matter                   |Hollow Bastion: Waterway (2)                           |2D2F532|       |       |9CF0   |
+|A6 |Dark Matter                   |Hollow Bastion: Grand Hall (1)                         |2D2F534|       |       |9CF0   |
+|A7 |Dark Matter                   |End of the World: Giant Crevasse (4)                   |2D2F536|       |       |9CF0   |
+|A8 |Meteor Strike                 |End of the World: Giant Crevasse (2)                   |2D2F538|       |       |74F0   |
