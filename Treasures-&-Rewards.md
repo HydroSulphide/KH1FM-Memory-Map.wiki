@@ -15,57 +15,57 @@ Following types are used:
 
 |Location                 |Item                          |Steam |Epic  |PS2   |Default|
 |:------------------------|:-----------------------------|:----:|:----:|:----:|:-----:|
-|Cove                     |Protect Chain                 |528D60|528D60|528D60|       |
+|Cove                     |Protect Chain                 |528D60|528D60|528D60|066E   |
 
 ## Traverse Town
 
 |Location                 |Item                          |Steam |Epic  |PS2   |Default|
 |:------------------------|:-----------------------------|:----:|:----:|:----:|:-----:|
-|First District           |Defense Up                    |528D88|      |      |       |
-|First District           |Postcard (Item Workshop roof) |528D8A|      |      |       |
-|Second District          |Postcard                      |528D8C|      |      |       |
-|Second District          |Mythril Shard                 |528D8E|      |      |       |
-|Second District          |Mega-Potion                   |528D90|      |      |       |
-|Alleyway Balcony         |Potion                        |528D92|      |      |       |
-|Alleyway                 |Pretty Stone                  |528D94|      |      |       |
-|Alleyway                 |Potion                        |528D96|      |      |       |
-|Green Room               |Mythril                       |528D9A|      |      |       |
-|Green Room               |Elixir                        |528D9C|      |      |       |
-|Red Room                 |Pretty Stone                  |528D9E|      |      |       |
-|Mystical House           |AP Up                         |528DA0|      |      |       |
-|Accessory Shop           |Mythril Shard                 |528DA2|      |      |       |
-|Secret Waterway          |Orichalcum                    |528DA4|      |      |       |
-|Gepetto's House          |Wishing Star                  |528DA6|      |      |       |
-|Item Workshop            |Mythril Shard                 |528DA8|      |      |       |
-|First District           |Postcard (Blue Trinity)       |528DB0|      |      |       |
-|Mystical House           |Puppies (1-3)                 |528E10|      |      |       |
-|Alleyway                 |Puppies (4-6)                 |528E12|      |      |       |
-|Item Workshop            |Puppies (7-9)                 |528E14|      |      |       |
-|Secret Waterway          |Puppies (10-12)               |528E16|      |      |       |
+|First District           |Defense Up                    |528D88|      |      |03FE   |
+|First District           |Postcard (Item Workshop roof) |528D8A|      |      |0D30   |
+|Second District          |Postcard                      |528D8C|      |      |0D30   |
+|Second District          |Mythril Shard                 |528D8E|      |      |0FD0   |
+|Second District          |Mega-Potion                   |528D90|      |      |0060   |
+|Alleyway Balcony         |Potion                        |528D92|      |      |0010   |
+|Alleyway                 |Pretty Stone                  |528D94|      |      |0E70   |
+|Alleyway                 |Potion                        |528D96|      |      |0010   |
+|Green Room               |Mythril                       |528D9A|      |      |0FE0   |
+|Green Room               |Elixir                        |528D9C|      |      |040E   |
+|Red Room                 |Pretty Stone                  |528D9E|      |      |0E70   |
+|Mystical House           |AP Up                         |528DA0|      |      |041E   |
+|Accessory Shop           |Mythril Shard                 |528DA2|      |      |0FD0   |
+|Secret Waterway          |Orichalcum                    |528DA4|      |      |042E   |
+|Gepetto's House          |Wishing Star                  |528DA6|      |      |033E   |
+|Item Workshop            |Mythril Shard                 |528DA8|      |      |0FD0   |
+|First District           |Postcard (Blue Trinity)       |528DB0|      |      |0D30   |
+|Mystical House           |Puppies (1-3)                 |528E10|      |      |0014   |
+|Alleyway                 |Puppies (4-6)                 |528E12|      |      |0024   |
+|Item Workshop            |Puppies (7-9)                 |528E14|      |      |0034   |
+|Secret Waterway          |Puppies (10-12)               |528E16|      |      |0044   |
 
 ## Wonderland
 
 |Location                 |Item                          |Steam |Epic  |PS2   |Default|
 |:------------------------|:-----------------------------|:----:|:----:|:----:|:-----:|
-|Rabbit Hole              |Elixir                        |528E18|      |      |       |
-|Rabbit Hole              |Camping Set                   |528E1A|      |      |       |
-|Rabbit Hole              |Mega-Potion                   |528E1C|      |      |       |
-|Rabbit Hole              |Megalixir                     |528E1E|      |      |       |
-|Bizarre Room Upright     |Mythril Shard                 |528E20|      |      |       |
-|Queen's Castle           |Thundara-G                    |528E28|      |      |       |
-|Queen's Castle           |Puppies (13-15)               |528E2A|      |      |       |
-|Queen's Castle           |Meteor-G                      |528E2C|      |      |       |
-|Lotus Forest             |Thundara-G                    |528E2E|      |      |       |
-|Lotus Forest             |Puppies (58-60)               |528E30|      |      |       |
-|Lotus Forest             |Orichalcum                    |528E32|      |      |       |
-|Lotus Forest             |Puppies (16-18)               |528E34|      |      |       |
-|Lotus Forest             |Scan-G 2                      |528E36|      |      |       |
-|Bizarre Room Sideways    |Defense Up                    |528E38|      |      |       |
-|Tea Party Garden         |Flare-G                       |528E3C|      |      |       |
-|Tea Party Garden         |Puppies (19-21)               |528E3E|      |      |       |
-|Tea Party Garden         |Dark Matter                   |528E40|      |      |       |
-|Tea Party Garden         |Mythril                       |528E42|      |      |       |
-|Lotus Forest             |Lady Luck                     |528E44|      |      |       |
+|Rabbit Hole              |Elixir                        |528E18|      |      |074E   |
+|Rabbit Hole              |Camping Set                   |528E1A|      |      |043E   |
+|Rabbit Hole              |Mega-Potion                   |528E1C|      |      |044E   |
+|Rabbit Hole              |Megalixir                     |528E1E|      |      |045E   |
+|Bizarre Room Upright     |Mythril Shard                 |528E20|      |      |046E   |
+|Queen's Castle           |Thundara-G                    |528E28|      |      |03B2   |
+|Queen's Castle           |Puppies (13-15)               |528E2A|      |      |0054   |
+|Queen's Castle           |Meteor-G                      |528E2C|      |      |03E2   |
+|Lotus Forest             |Thundara-G                    |528E2E|      |      |03B2   |
+|Lotus Forest             |Puppies (58-60)               |528E30|      |      |0144   |
+|Lotus Forest             |Orichalcum                    |528E32|      |      |047E   |
+|Lotus Forest             |Puppies (16-18)               |528E34|      |      |0064   |
+|Lotus Forest             |Scan-G 2                      |528E36|      |      |0332   |
+|Bizarre Room Sideways    |Defense Up                    |528E38|      |      |0990   |
+|Tea Party Garden         |Flare-G                       |528E3C|      |      |0072   |
+|Tea Party Garden         |Puppies (19-21)               |528E3E|      |      |0074   |
+|Tea Party Garden         |Dark Matter                   |528E40|      |      |099E   |
+|Tea Party Garden         |Mythril                       |528E42|      |      |032E   |
+|Lotus Forest             |Lady Luck                     |528E44|      |      |048E   |
 
 ## Deep Jungle
 
@@ -294,6 +294,13 @@ Following types are used:
 |XX21                    |Ability (Goofy) |[Ability-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Ability-ID)|
 |XXB1                    |Ability (Shared)|[Ability-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Ability-ID)|
 |XXF0                    |Item            |[Item-ID](https://github.com/HydroSulphide/KH1FM-Memory-Map/wiki/Item-ID)      |
+
+How the conversion from treasure (with least significant nibble equals 0xE) to reward works:
+* To get from treasure value to reward address you need to calculate it relative to the the first reward entry like this: 0x2D2F3E8 + 2 * reward_id
+* For example the chest in Destiny Island (Protect Chain) has value 0x066E, which means it's the reward with id 0x66
+* This means the address of the reward Sora will get by opening is the value at: 0x2D2F3E8 + 2 * 0x66 = 0x2D2F4B4
+* The default value at 0x2D2F4B4 = 0x11F0 
+* 0x11F0 means an item with ID 11, which is Protect Chain.
 
 |Reward                        |Description                                            |Steam  |Epic   |PS2    |Default|
 |:-----------------------------|:------------------------------------------------------|:-----:|:-----:|:-----:|:-----:|
