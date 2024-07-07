@@ -359,15 +359,15 @@ Following types are used:
 |Elixir                        |Agrabah: Cave of Wonders: Bottomless Hall (2)          |2D2F48C|       |       |       |
 |Mega-Potion                   |Agrabah: Cave of Wonders: Bottomless Hall (3)          |2D2F48E|       |       |       |
 |Protera Chain                 |Agrabah: Cave of Wonders: Dark Chamber (1)             |2D2F490|       |       |       |
-|Olympus Coliseum Mythril Shard|Gates                                                  |2D2F492|       |       |       |
-|Olympus Coliseum Violetta     |Gates                                                  |2D2F494|       |       |       |
-|Monstro Mythril Shard         |Mouth                                                  |2D2F496|       |       |       |
-|Hollow Bastion Defense Up     |Rising Falls                                           |2D2F498|       |       |       |
-|Hollow Bastion Orichalcum     |Castle Gates                                           |2D2F49A|       |       |       |
-|Hollow Bastion Thundara Ring  |High Tower                                             |2D2F49C|       |       |       |
-|Hollow Bastion AP Up          |Entrance Hall                                          |2D2F49E|       |       |       |
-|Spellbinder                   |Merlin                                                 |2D2F4A0|       |       |       |
-|Dream Rod                     |Merlin                                                 |2D2F4A2|       |       |       |
+|Mythril Shard                 |Olympus Coliseum: Gates (3)                            |2D2F492|       |       |       |
+|Violetta                      |Olympus Coliseum: Gates (4)                            |2D2F494|       |       |       |
+|Mythril Shard                 |Monstro: Mouth (5)                                     |2D2F496|       |       |       |
+|Defense Up                    |Hollow Bastion: Rising Falls (3)                       |2D2F498|       |       |       |
+|Orichalcum                    |Hollow Bastion: Castle Gates (2)                       |2D2F49A|       |       |       |
+|Thundara Ring                 |Hollow Bastion: High Tower (2)                         |2D2F49C|       |       |       |
+|AP Up                         |Hollow Bastion: Entrance Hall (1)                      |2D2F49E|       |       |       |
+|Spellbinder                   |Merlin (All Magic Tier 1)                              |2D2F4A0|       |       |       |
+|Dream Rod                     |Merlin (All Magic Tier 3)                              |2D2F4A2|       |       |       |
 |Combo Plus                    |Phil Cup Solo                                          |2D2F4A4|       |       |       |
 |Orichalcum                    |Pegasus Cup Solo                                       |2D2F4A6|       |       |       |
 |Critical Plus                 |Hercules Cup Solo                                      |2D2F4A8|       |       |       |
@@ -376,7 +376,7 @@ Following types are used:
 |Dark Matter                   |Pegasus Cup Time                                       |2D2F4AE|       |       |       |
 |Gravity Break                 |Hercules Cup Time                                      |2D2F4B0|       |       |       |
 |Save The King                 |Hades Cup Time                                         |2D2F4B2|       |       |       |
-|Destiny Islands Protect Chain |Cove                                                   |2D2F4B4|       |       |       |
+|Protect Chain                 |Destiny Islands: Cove (1)                              |2D2F4B4|       |       |       |
 |Cottage                       |Postcard 1                                             |2D2F4B6|       |       |       |
 |Mythril Shard                 |Postcard 2                                             |2D2F4B8|       |       |       |
 |Mega-Potion                   |Postcard 3                                             |2D2F4BA|       |       |       |
@@ -388,35 +388,51 @@ Following types are used:
 |AP Up                         |Postcard 9                                             |2D2F4C6|       |       |       |
 |Defense Up                    |Postcard 10                                            |2D2F4C8|       |       |       |
 |Mythril                       |51 Puppies                                             |2D2F4CA|       |       |       |
-|Deep Jungle Mega-Potion       |Cliff                                                  |2D2F4CC|       |       |       |
-|Deep Jungle Mythril Shard     |Cliff                                                  |2D2F4CE|       |       |       |
-|Wonderland Elixir             |Rabbit Hole                                            |2D2F4D0|       |       |       |
-|Deep Jungle Mithril           |Tree House                                             |2D2F4D2|       |       |       |
-|Agrabah Protera Chain         |Palace Gates                                           |2D2F4D4|       |       |       |
-|Agrabah Thunder Ring          |Cave of Wonders: Relic Chamber                         |2D2F4D6|       |       |       |
-|Neverland Protera Chain       |Ship: Cabin                                            |2D2F4D8|       |       |       |
-|Hollow Bastion Blizzara Ring  |Rising Falls                                           |2D2F4DA|       |       |       |
-|Hollow Bastion Fira Ring      |Waterway                                               |2D2F4DC|       |       |       |
-|End Of The World Mythril Shard 1|Final Dimension                                        |2D2F4DE|       |       |       |
-|Pretty Stone                  |End Of The World Fight 1                               |2D2F4E0|       |       |       |
-|End Of The World Mega Potion  |Final Dimension                                        |2D2F4E2|       |       |       |
-|Mythril                       |End Of The World Fight 2                               |2D2F4E4|       |       |       |
-|End Of The World Elixir       |Final Dimension                                        |2D2F4E6|       |       |       |
-|End Of The World Mythril Shard 2|Final Dimension                                        |2D2F4E8|       |       |       |
-|Pretty Stone                  |End Of The World Fight 3                               |2D2F4EA|       |       |       |
-|End Of The World Cottage      |Final Dimension                                        |2D2F4EC|       |       |       |
-|Gale                          |End Of The World Fight 4                               |2D2F4EE|       |       |       |
-|AP Up                         |End Of The World Fight 5                               |2D2F4F0|       |       |       |
-|End Of The World Spirit Gem   |World Terminus: Traverse Town                          |2D2F4F6|       |       |       |
-|End Of The World Thunder Gem  |World Terminus: Wonderland                             |2D2F4F8|       |       |       |
-|End Of The World Frost Gem    |World Terminus: Olympus Coliseum                       |2D2F4FA|       |       |       |
-|End Of The World Bright Gem   |World Terminus: Deep Jungle                            |2D2F4FC|       |       |       |
-|End Of The World Blaze Gem    |World Terminus: Agrabah                                |2D2F4FE|       |       |       |
-|End Of The World Lucid Gem    |World Terminus: Halloween Town                         |2D2F500|       |       |       |
-|End Of The World Mighty Shield|World Terminus: Neverland                              |2D2F502|       |       |       |
-|End Of The World Elixir       |World Terminus: Hollow Bastion                         |2D2F504|       |       |       |
+|Mega-Potion                   |Deep Jungle: Cliff (1)                                 |2D2F4CC|       |       |       |
+|Mythril Shard                 |Deep Jungle: Cliff (2)                                 |2D2F4CE|       |       |       |
+|Elixir                        |Wonderland: Rabbit Hole (1)                            |2D2F4D0|       |       |       |
+|Mithril                       |Deep Jungle: Tree House (3)                            |2D2F4D2|       |       |       |
+|Protera Chain                 |Agrabah: Palace Gates (1)                              |2D2F4D4|       |       |       |
+|Thunder Ring                  |Agrabah: Cave of Wonders: Relic Chamber (2)            |2D2F4D6|       |       |       |
+|Protera Chain                 |Neverland: Ship: Cabin (1)                             |2D2F4D8|       |       |       |
+|Blizzara Ring                 |Hollow Bastion: Rising Falls (5)                       |2D2F4DA|       |       |       |
+|Fira Ring                     |Hollow Bastion: Waterway (1)                           |2D2F4DC|       |       |       |
+|Mythril Shard 1               |End of the World: Final Dimension (1)                  |2D2F4DE|       |       |       |
+|Pretty Stone                  |End Of The World: Fight 1                              |2D2F4E0|       |       |       |
+|Mega Potion                   |End of the World: Final Dimension (2)                  |2D2F4E2|       |       |       |
+|Mythril                       |End Of The World: Fight 2                              |2D2F4E4|       |       |       |
+|Elixir                        |End of the World: Final Dimension (3)                  |2D2F4E6|       |       |       |
+|Mythril Shard 2               |End of the World: Final Dimension (4)                  |2D2F4E8|       |       |       |
+|Pretty Stone                  |End Of The World: Fight 3                              |2D2F4EA|       |       |       |
+|Cottage                       |End of the World: Final Dimension (5)                  |2D2F4EC|       |       |       |
+|Gale                          |End Of The World: Fight 4                              |2D2F4EE|       |       |       |
+|AP Up                         |End Of The World: Fight 5                              |2D2F4F0|       |       |       |
+|Spirit Gem                    |World Terminus: Traverse Town (1)                      |2D2F4F6|       |       |       |
+|Thunder Gem                   |World Terminus: Wonderland (1)                         |2D2F4F8|       |       |       |
+|Frost Gem                     |World Terminus: Olympus Coliseum (1)                   |2D2F4FA|       |       |       |
+|Bright Gem                    |World Terminus: Deep Jungle (1)                        |2D2F4FC|       |       |       |
+|Blaze Gem                     |World Terminus: Agrabah (1)                            |2D2F4FE|       |       |       |
+|Lucid Gem                     |World Terminus: Halloween Town (1)                     |2D2F500|       |       |       |
+|Mighty Shield                 |World Terminus: Neverland (1)                          |2D2F502|       |       |       |
+|Elixir                        |World Terminus: Hollow Bastion (1)                     |2D2F504|       |       |       |
 |Diamond Dust                  |Ice Titan                                              |2D2F510|       |       |       |
 |One-Winged Angel              |Sephiroth                                              |2D2F512|       |       |       |
 |Zantetsuken                   |Kurt Zisa                                              |2D2F514|       |       |       |
 |EXP Necklace                  |The Unknown                                            |2D2F516|       |       |       |
-|Encounter Plus                |Moogle                                                 |2D2F518|       |       |       |
+|Encounter Plus                |Moogle (Synthesize 15 items)                           |2D2F518|       |       |       |
+|Dark Matter                   |Wonderland: Tea Party Garden (3)                       |2D2F518|       |       |       |
+|Shiva Belt                    |Olympus Coliseum: Gates (6)                            |2D2F518|       |       |       |
+|Dark Matter                   |Hundred Acre Wood: Bouncing Spot (2)                   |2D2F518|       |       |       |
+|Dark Matter                   |Agrabah: Main Street (2)                               |2D2F518|       |       |       |
+|Ifrit Belt                    |Agrabah: Cave of Wonders: Entrance (3)                 |2D2F518|       |       |       |
+|Dark Matter                   |Monstro: Chamber 6 (5)                                 |2D2F518|       |       |       |
+|Orichalcum                    |Halloween Town: Oogie's Manor (1)                      |2D2F518|       |       |       |
+|Dark Matter                   |Halloween Town: Cemetery (1)                           |2D2F518|       |       |       |
+|Dark Matter                   |Neverland: Ship: Hold (2)                              |2D2F518|       |       |       |
+|Orichalcum                    |Neverland: Pirate Ship (2)                             |2D2F518|       |       |       |
+|Ramuh Belt                    |Hollow Bastion: Lift Stop (1)                          |2D2F518|       |       |       |
+|Royal Crown                   |Hollow Bastion: Lift Stop (3)                          |2D2F518|       |       |       |
+|Dark Matter                   |Hollow Bastion: Waterway (2)                           |2D2F518|       |       |       |
+|Dark Matter                   |Hollow Bastion: Grand Hall (1)                         |2D2F518|       |       |       |
+|Dark Matter                   |End of the World: Giant Crevasse (4)                   |2D2F518|       |       |       |
+|Encounter Plus                |End of the World: Giant Crevasse (2)                   |2D2F518|       |       |       |
