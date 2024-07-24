@@ -1,6 +1,6 @@
 # General
 
-Every Item has following stats at their corresponding offsets relative to the start address:
+Every Ability has following information at their corresponding offsets relative to the start address:
 * AP Cost: +0x0
 * Name Pointer: +0x4 (4 Bytes)
 * Description Pointer: +0x8 (4 Bytes)
