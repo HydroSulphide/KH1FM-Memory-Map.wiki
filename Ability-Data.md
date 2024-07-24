@@ -1,3 +1,12 @@
+# General
+
+Every Item has following stats at their corresponding offsets relative to the start address:
+* AP Cost: +0x0
+* Name Pointer: +0x4 (4 Bytes)
+* Description Pointer: +0x8 (4 Bytes)
+
+# Start Address
+
 |Name                |Steam  |Epic   |PS2    |Default|
 |:-------------------|:-----:|:-----:|:-----:|:-----:|
 |High Jump           |2D26118|       |       |0      |
