@@ -32,7 +32,7 @@ Needs confirmation, but it seems that every character information is 74 Bytes lo
 |Item Slot 6         |2DE938B|       |       |1           |
 |Item Slot 7         |2DE938C|       |       |1           |
 |Item Slot 8         |2DE938D|       |       |1           |
-|Equipped Weapon     |2DE9396|       |       |4           |
+|Equipped Weapon     |2DE9396|       |       |1           |
 |EXP                 |2DE93A0|       |       |4           |
 |Ability Slot 1      |2DE93A4|       |       |1           |
 |Ability Slot 2      |2DE93A5|       |       |1           |
@@ -114,7 +114,7 @@ Needs confirmation, but it seems that every character information is 74 Bytes lo
 |Item Slot 6         |2DE93FF|       |       |1           |
 |Item Slot 7         |2DE9400|       |       |1           |
 |Item Slot 8         |2DE9401|       |       |1           |
-|Equipped Weapon     |2DE940A|       |       |4           |
+|Equipped Weapon     |2DE940A|       |       |1           |
 |EXP                 |2DE9414|       |       |4           |
 |Ability Slot 1      |2DE9418|       |       |1           |
 |Ability Slot 2      |2DE9419|       |       |1           |
@@ -196,7 +196,7 @@ Needs confirmation, but it seems that every character information is 74 Bytes lo
 |Item Slot 6         |2DE9373|       |       |1           |
 |Item Slot 7         |2DE9474|       |       |1           |
 |Item Slot 8         |2DE9475|       |       |1           |
-|Equipped Weapon     |2DE947E|       |       |4           |
+|Equipped Weapon     |2DE947E|       |       |1           |
 |EXP                 |2DE9488|       |       |4           |
 |Ability Slot 1      |2DE948C|       |       |1           |
 |Ability Slot 2      |2DE948D|       |       |1           |
