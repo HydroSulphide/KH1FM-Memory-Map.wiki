@@ -252,7 +252,7 @@ Only confirmed on the steam version, but they should be the same on epic and ps2
 |F7 |Shiny Crystal    |Synthesis Material|
 |F8 |Bright Shard     |Synthesis Material|
 |F9 |Bright Gem       |Synthesis Material|
-|FA |Btright Crystal  |Synthesis Material|
+|FA |Bright Crystal   |Synthesis Material|
 |FB |Mystery Goo      |Synthesis Material|
 |FC |Gale             |Synthesis Material|
 |FD |Mythril Shard    |Synthesis Material|
