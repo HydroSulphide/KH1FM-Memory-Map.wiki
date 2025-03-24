@@ -140,8 +140,8 @@ Only confirmed on the steam version, but they should be the same on epic and ps2
 |87 |Spear            |Weapon (Tarzan)   |
 |88 |No Weapon        |Weapon (-)        |
 |89 |Sword            |Weapon (Aladdin)  |
-|8A |No Weapon        |Weapon (-)        |
-|8B |No Weapon        |Weapon (-)        |
+|8A |No Weapon        |Weapon (Ariel)    |
+|8B |No Weapon        |Weapon (Jack)     |
 |8C |Dagger           |Weapon (Peter Pan)|
 |8D |Claws            |Weapon (Beast)    |
 |8E |Tent             |Menu Consumable   |
